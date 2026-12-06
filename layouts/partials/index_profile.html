@@ -8,25 +8,9 @@
             <p class="home-hero__eyebrow">{{ . }}</p>
             {{- end }}
 
-            {{- $heroTitle := .title | default site.Title -}}
             <h1 id="home-hero-title" class="home-hero__title">
-                {{- if eq $heroTitle "More often confused than knowing." -}}
-                <span class="home-hero__title-line">More often confused</span>
-                <span class="home-hero__title-line">than knowing.</span>
-                {{- else -}}
-                {{ $heroTitle | markdownify }}
-                {{- end -}}
+                {{ .title | default site.Title | markdownify }}
             </h1>
-
-            <div class="home-hero__lede">
-                {{- with .subheadline }}
-                <p class="home-hero__subheadline">{{ . | markdownify }}</p>
-                {{- end }}
-
-                {{- with .intro }}
-                <p class="home-hero__intro">{{ . | markdownify }}</p>
-                {{- end }}
-            </div>
 
             <div class="home-hero__action-cluster">
                 <div class="home-hero__actions">

@@ -311,19 +311,15 @@ html[data-mus-theme="herbarium-lavender"] a {
 /* === Buttons === */
 
 html[data-mus-theme="herbarium-lavender"] .button,
-html[data-mus-theme="herbarium-lavender"] .home-hero__button,
 html[data-mus-theme="herbarium-lavender"] .profile .buttons .button {
     border-color: color-mix(in srgb, var(--mus-accent) 34%, var(--mus-border) 66%);
 }
 
-html[data-mus-theme="herbarium-lavender"] .home-hero__button:not(.home-hero__button--secondary),
 html[data-mus-theme="herbarium-lavender"] .profile .buttons .button {
     background: color-mix(in srgb, var(--mus-action) 88%, var(--mus-text) 12%);
     color: var(--mus-surface-soft);
 }
 
-html[data-mus-theme="herbarium-lavender"] .home-hero__button:not(.home-hero__button--secondary):hover,
-html[data-mus-theme="herbarium-lavender"] .home-hero__button:not(.home-hero__button--secondary):focus-visible,
 html[data-mus-theme="herbarium-lavender"] .profile .buttons .button:hover,
 html[data-mus-theme="herbarium-lavender"] .profile .buttons .button:focus-visible {
     background: color-mix(in srgb, var(--mus-accent) 78%, var(--mus-text) 22%);
@@ -507,7 +503,6 @@ html[data-mus-theme="herbarium-lavender"] .classification .classification-index_
     color: color-mix(in srgb, var(--mus-text) 86%, var(--mus-accent) 14%);
 }
 
-html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary,
 html[data-mus-theme="herbarium-lavender"] .library-links__item,
 html[data-mus-theme="herbarium-lavender"] .classification .classification-index__link {
     box-shadow:
@@ -515,14 +510,6 @@ html[data-mus-theme="herbarium-lavender"] .classification .classification-index_
         0 8px 18px rgba(63, 52, 44, 0.045);
 }
 
-html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary {
-    border-color: var(--mus-border-strong);
-    background: transparent;
-    color: var(--mus-accent);
-}
-
-html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:hover,
-html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:focus-visible,
 html[data-mus-theme="herbarium-lavender"] .button:hover,
 html[data-mus-theme="herbarium-lavender"] .button:focus-visible,
 html[data-mus-theme="herbarium-lavender"] .library-links__item:hover,
@@ -535,14 +522,6 @@ html[data-mus-theme="herbarium-lavender"] .classification .classification-index_
     box-shadow: 0 10px 20px var(--focus-ring-soft);
 }
 
-html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:hover,
-html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:focus-visible {
-    border-color: var(--mus-accent);
-    background: var(--mus-panel-bg);
-    color: var(--mus-accent) !important;
-}
-
-html[data-mus-theme="herbarium-lavender"] .home-hero__button:active,
 html[data-mus-theme="herbarium-lavender"] .button:active,
 html[data-mus-theme="herbarium-lavender"] .library-links__item:active,
 html[data-mus-theme="herbarium-lavender"] .classification .classification-index__link:active {
@@ -1448,12 +1427,10 @@ html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .lang-link.is-activ
     background: color-mix(in srgb, var(--mus-lavender-night) 58%, var(--mus-accent-mist) 42%);
 }
 
-html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .home-hero__button:not(.home-hero__button--secondary),
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .profile .buttons .button {
     color: var(--mus-surface-soft);
 }
 
-html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .home-hero__button--secondary,
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .button,
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .library-links__item,
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .classification .classification-index__link,
@@ -1467,8 +1444,6 @@ html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .graph-inspector__l
     box-shadow: none;
 }
 
-html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .home-hero__button--secondary:hover,
-html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .home-hero__button--secondary:focus-visible,
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .button:hover,
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .button:focus-visible,
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .library-links__item:hover,
@@ -1794,4 +1769,57 @@ html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .post-single .post-
 html[data-mus-theme="herbarium-lavender"][data-theme="dark"] .post-single .post-content a:visited {
     color: color-mix(in srgb, var(--mus-accent) 88%, var(--mus-text) 12%) !important;
     border-bottom-color: currentColor;
+}
+/* Homepage destinations stay quiet within the editorial hero. */
+html[data-mus-theme="herbarium-lavender"] .home-hero__button,
+html[data-mus-theme="herbarium-lavender"] .home-hero__button:not(.home-hero__button--secondary),
+html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary {
+    min-height: 44px;
+    padding: 0.45rem 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--mus-link);
+    box-shadow: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: color-mix(in srgb, currentColor 34%, transparent);
+    text-underline-offset: 0.26em;
+    transition:
+        color 0.2s ease,
+        opacity 0.2s ease,
+        text-decoration-color 0.2s ease;
+}
+
+html[data-mus-theme="herbarium-lavender"] .home-hero__button:hover,
+html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:hover {
+    background: transparent;
+    border: 0;
+    color: color-mix(in srgb, var(--mus-accent) 78%, var(--mus-text) 22%);
+    box-shadow: none;
+    transform: none;
+    text-decoration-color: currentColor;
+    opacity: 1;
+}
+
+html[data-mus-theme="herbarium-lavender"] .home-hero__button:focus-visible,
+html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:focus-visible {
+    background: transparent;
+    border: 0;
+    color: var(--mus-accent);
+    box-shadow: none;
+    transform: none;
+    text-decoration-color: currentColor;
+    outline: 2px solid var(--mus-focus);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+html[data-mus-theme="herbarium-lavender"] .home-hero__button:active,
+html[data-mus-theme="herbarium-lavender"] .home-hero__button--secondary:active {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    transform: none;
+    opacity: 0.78;
 }

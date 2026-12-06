@@ -7,15 +7,7 @@
 {{- $pages = $pages.ByDate.Reverse -}}
 {{- $feedPages := first 7 $pages -}}
 {{- if gt (len $feedPages) 0 }}
-<section class="home-feed" aria-labelledby="home-feed-title">
-    <div class="home-feed__header">
-        <p class="home-feed__eyebrow">{{ cond (eq site.Language.Lang "id") "Tulisan terbaru" "Latest writing" }}</p>
-        <div class="home-feed__heading-wrap">
-            <h2 id="home-feed-title" class="home-feed__title">{{ cond (eq site.Language.Lang "id") "From the Garden" "From the Garden" }}</h2>
-            <p class="home-feed__intro">{{ cond (eq site.Language.Lang "id") "Catatan reflektif, eksperimen kecil, dan hal-hal yang masih tumbuh" "Reflective notes, small experiments, and thoughts still taking shape." }}</p>
-        </div>
-    </div>
-
+<div class="home-feed">
     <div class="home-feed__grid">
         {{- range $index, $page := $feedPages }}
         {{- $class := "post-entry" }}
@@ -52,5 +44,5 @@
         </article>
         {{- end }}
     </div>
-</section>
+</div>
 {{- end }}
