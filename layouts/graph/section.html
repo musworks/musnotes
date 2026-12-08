@@ -5,28 +5,8 @@
     {{- $graphScript = $graphScript | fingerprint -}}
 {{- end -}}
 
-<section class="garden-graph" aria-labelledby="garden-graph-title">
+<section class="garden-graph" aria-label="{{ cond (eq site.Language.Lang "id") "Graph relasi" "Relationship graph" }}">
     <div class="garden-graph__inner">
-        <header class="garden-graph__header">
-            {{- partial "breadcrumbs.html" . }}
-            <p class="garden-graph__eyebrow">{{ cond (eq site.Language.Lang "id") "Relasi yang tumbuh sendiri" "An automatically growing map" }}</p>
-            <div class="garden-graph__heading-wrap">
-                <h1 id="garden-graph-title" class="garden-graph__title">{{ .Title }}</h1>
-                {{- with .Description }}
-                <p class="garden-graph__subtitle">{{ . }}</p>
-                {{- end }}
-            </div>
-            {{- if .Content }}
-            <div class="garden-graph__intro">
-                {{- if not (.Param "disableAnchoredHeadings") -}}
-                    {{- partial "anchored_headings.html" .Content -}}
-                {{- else -}}
-                    {{ .Content }}
-                {{- end -}}
-            </div>
-            {{- end }}
-        </header>
-
         <div
             class="graph-explorer"
             id="graph-explorer"

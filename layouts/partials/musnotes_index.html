@@ -1,33 +1,13 @@
 {{- $notes := .RegularPagesRecursive.ByDate.Reverse -}}
 {{- $paginator := .Paginate $notes -}}
 {{- $lang := site.Language.Lang -}}
-{{- $eyebrow := cond (eq $lang "id") "Indeks catatan" "Field notes index" -}}
 {{- $emptyCopy := cond (eq $lang "id") "Catatan di ruang belum ada dalam bahasa inggris." "English notes are still being cultivated. The Indonesian index contains the current field notes." -}}
 {{- $emptyLinkLabel := cond (eq $lang "id") "Kembali nanti" "Open Indonesian index" -}}
 {{- $idTranslations := where .AllTranslations "Lang" "id" -}}
 {{- $idPage := cond (gt (len $idTranslations) 0) (index $idTranslations 0) nil -}}
 
-<section class="musnotes-index" aria-labelledby="musnotes-index-title">
+<section class="musnotes-index" aria-label="{{ cond (eq $lang "id") "Catatan" "Notes" }}">
   <div class="musnotes-index__inner">
-    <header class="musnotes-index__header">
-      {{- partial "breadcrumbs.html" . }}
-      <p class="musnotes-index__eyebrow">{{ $eyebrow }}</p>
-      <div class="musnotes-index__heading">
-        <h1 id="musnotes-index-title" class="musnotes-index__title">{{ .Title }}</h1>
-        {{- with .Description }}
-        <p class="musnotes-index__subtitle">{{ . }}</p>
-        {{- end }}
-      </div>
-    </header>
-
-    {{- if .Content }}
-    <div class="musnotes-index__prologue md-content">
-      {{- if not (.Param "disableAnchoredHeadings") }}
-      {{- partial "anchored_headings.html" .Content -}}
-      {{- else }}{{ .Content }}{{ end }}
-    </div>
-    {{- end }}
-
     {{- if gt (len $paginator.Pages) 0 }}
     <div class="musnotes-notes" role="list">
       {{- range $paginator.Pages }}

@@ -9,6 +9,8 @@
 {{- $isSilvaNigra := and .IsSection (hasSuffix .RelPermalink "/silva-nigra/") -}}
 {{- $isMusnotes := and .IsSection (hasSuffix .RelPermalink "/musnotes/") -}}
 {{- $isArchives := and .IsSection (hasSuffix .RelPermalink "/archives/") -}}
+{{- $isGardenNode := eq .Type "garden-node" -}}
+{{- $isProjects := and .IsSection (eq .Section "projects") -}}
 
 {{- if $isSilvaNigra }}
 {{- partial "silva_archive.html" . }}
@@ -18,7 +20,7 @@
 {{- partial "archives_register.html" . }}
 {{- else }}
 
-{{- if not .IsHome | and .Title }}
+{{- if and (not $isGardenNode) (not $isProjects) (not .IsHome) .Title }}
 <header class="page-header">
   {{- partial "breadcrumbs.html" . }}
   <h1>
@@ -48,7 +50,7 @@
 </header>
 {{- end }}
 
-{{- if .Content }}
+{{- if and (not $isGardenNode) (not $isProjects) .Content }}
 <div class="md-content">
   {{- if not (.Param "disableAnchoredHeadings") }}
   {{- partial "anchored_headings.html" .Content -}}

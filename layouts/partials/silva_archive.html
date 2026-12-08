@@ -1,40 +1,13 @@
 {{- $sectionPages := .Sections.ByWeight -}}
 {{- $recentPages := first 8 (.RegularPagesRecursive.ByDate.Reverse) -}}
-{{- $archiveLabel := cond (eq site.Language.Lang "id") "Arsip" "Imagined archive" -}}
 {{- $chamberLabel := cond (eq site.Language.Lang "id") "Ruang" "Chamber" -}}
-{{- $recentLabel := cond (eq site.Language.Lang "id") "Fragmen terbaru" "Recent fragments" -}}
-{{- $recentIntro := cond (eq site.Language.Lang "id") "Catatan baru dari hutan hitam." "Notes newly fallen from the black forest, arranged as a quiet index." -}}
 {{- $noteLabelPlural := cond (eq site.Language.Lang "id") "catatan" "notes" -}}
 {{- $noteLabelSingular := cond (eq site.Language.Lang "id") "catatan" "note" -}}
 
-<section class="silva-archive" aria-labelledby="silva-archive-title">
+<section class="silva-archive" aria-label="{{ cond (eq site.Language.Lang "id") "Arsip Silva Nigra" "Silva Nigra archive" }}">
   <div class="silva-archive__inner">
-    <header class="silva-archive__header">
-      {{- partial "breadcrumbs.html" . }}
-      <p class="silva-archive__eyebrow">{{ $archiveLabel }}</p>
-      <div class="silva-archive__heading">
-        <h1 id="silva-archive-title" class="silva-archive__title">{{ .Title }}</h1>
-        {{- with .Description }}
-        <p class="silva-archive__subtitle">{{ . }}</p>
-        {{- end }}
-      </div>
-    </header>
-
-    {{- if .Content }}
-    <div class="silva-archive__prologue md-content">
-      {{- if not (.Param "disableAnchoredHeadings") }}
-      {{- partial "anchored_headings.html" .Content -}}
-      {{- else }}{{ .Content }}{{ end }}
-    </div>
-    {{- end }}
-
     {{- if gt (len $sectionPages) 0 }}
-    <section class="silva-archive__chambers" aria-labelledby="silva-chambers-title">
-      <div class="silva-archive__section-head">
-        <p class="silva-archive__section-kicker">{{ $chamberLabel }}</p>
-        <h2 id="silva-chambers-title" class="silva-archive__section-title">{{ cond (eq site.Language.Lang "id") "Ruang arsip" "Archive chambers" }}</h2>
-      </div>
-
+    <section class="silva-archive__chambers" aria-label="{{ cond (eq site.Language.Lang "id") "Ruang arsip" "Archive chambers" }}">
       <div class="silva-archive__chamber-grid">
         {{- range $sectionPages }}
         {{- $sectionCount := len .RegularPagesRecursive -}}
@@ -59,13 +32,7 @@
     {{- end }}
 
     {{- if gt (len $recentPages) 0 }}
-    <section class="silva-archive__recent" aria-labelledby="silva-recent-title">
-      <div class="silva-archive__section-head">
-        <p class="silva-archive__section-kicker">{{ cond (eq site.Language.Lang "id") "Indeks" "Index" }}</p>
-        <h2 id="silva-recent-title" class="silva-archive__section-title">{{ $recentLabel }}</h2>
-        <p class="silva-archive__section-intro">{{ $recentIntro }}</p>
-      </div>
-
+    <section class="silva-archive__recent" aria-label="{{ cond (eq site.Language.Lang "id") "Fragmen terbaru" "Recent fragments" }}">
       <div class="silva-fragments" role="list">
         {{- range $index, $page := $recentPages }}
         {{- $displayIndex := printf "%02d" (add $index 1) -}}

@@ -1,5 +1,5 @@
 ---
-title: "Digital Garden"
-description: "A living map of notes, fragments, and thought."
+title: "Garden"
+description: "An evolving map of knowledge and thought."
 weight: 1
 ---

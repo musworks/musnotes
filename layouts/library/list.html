@@ -1,25 +1,8 @@
 {{- define "main" -}}
 {{- $pages := .RegularPages.ByTitle -}}
 
-<section class="library-page" aria-labelledby="library-title">
+<section class="library-page" aria-label="{{ cond (eq site.Language.Lang "id") "Koleksi Library" "Library collection" }}">
   <div class="library-page__inner">
-    <header class="library-page__hero">
-      {{- partial "breadcrumbs.html" . -}}
-      <p class="library-page__eyebrow">{{ cond (eq site.Language.Lang "id") "Rak belajar yang terus bertambah" "An evolving shelf for learning" }}</p>
-      <h1 id="library-title" class="library-page__title">{{ .Title }}</h1>
-      <p class="library-page__subtitle">{{ .Description | default (cond (eq site.Language.Lang "id") "Daftar buku dan resource yang aku punya, baca, pakai, atau simpan untuk nanti." "Books and resources I own, read, use, or keep for later.") }}</p>
-    </header>
-
-    {{- if .Content -}}
-    <div class="library-page__intro md-content">
-      {{- if not (.Param "disableAnchoredHeadings") -}}
-      {{- partial "anchored_headings.html" .Content -}}
-      {{- else -}}
-      {{- .Content -}}
-      {{- end -}}
-    </div>
-    {{- end -}}
-
     {{- if gt (len $pages) 0 -}}
     <div class="library-grid" role="list">
       {{- range $pages -}}

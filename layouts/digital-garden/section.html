@@ -1,27 +1,8 @@
 {{- define "main" }}
 {{- $musnotesPage := .Site.GetPage "section" (printf "%s/%s" .Section "musnotes") -}}
 {{- $silvaNigraPage := .Site.GetPage "section" (printf "%s/%s" .Section "silva-nigra") -}}
-<section class="garden-landing" aria-labelledby="garden-landing-title">
+<section class="garden-landing" aria-label="{{ cond (eq site.Language.Lang "id") "Bagian Digital Garden" "Digital Garden sections" }}">
   <div class="garden-landing__inner">
-    <header class="garden-landing__header">
-      {{- partial "breadcrumbs.html" . }}
-      <p class="garden-landing__eyebrow">{{ cond (eq site.Language.Lang "id") "Peta yang terus tumbuh" "An ever-growing field guide" }}</p>
-      <div class="garden-landing__heading-wrap">
-        <h1 id="garden-landing-title" class="garden-landing__title">{{ .Title }}</h1>
-        {{- with .Description }}
-        <p class="garden-landing__subtitle">{{ . }}</p>
-        {{- end }}
-      </div>
-    </header>
-
-    {{- if .Content }}
-    <div class="garden-landing__content md-content">
-      {{- if not (.Param "disableAnchoredHeadings") }}
-      {{- partial "anchored_headings.html" .Content -}}
-      {{- else }}{{ .Content }}{{ end }}
-    </div>
-    {{- end }}
-
     <div class="garden-landing__cards">
       {{- with $musnotesPage }}
       <a href="{{ .RelPermalink }}" class="garden-landing__card garden-landing__card--musnotes">
