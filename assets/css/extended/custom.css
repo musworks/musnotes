@@ -310,7 +310,7 @@ code,
 pre,
 kbd,
 samp {
-    font-family: Consolas, "Courier New", monospace;
+    font-family: var(--mus-font-mono, Consolas), "Courier New", monospace;
 }
 
 body {
@@ -3813,65 +3813,46 @@ body:has(.musnotes-index) .main {
 .silva-archive__chamber-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
+    grid-auto-rows: 1fr;
+    column-gap: clamp(1.25rem, 2.4vw, 2.25rem);
+    row-gap: 1.5rem;
 }
 
 .silva-chamber {
-    position: relative;
-    min-height: 100%;
-    padding: clamp(1rem, 1.7vw, 1.25rem);
-    border: 1px solid rgba(107, 79, 91, 0.16);
-    border-radius: 18px;
-    background:
-        radial-gradient(circle at top right, rgba(137, 168, 138, 0.12), transparent 35%),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.66), rgba(245, 240, 234, 0.92));
-    box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.34),
-        0 18px 34px rgba(84, 68, 73, 0.045);
-    overflow: hidden;
-    cursor: pointer;
-    transition:
-        transform 0.24s ease,
-        border-color 0.24s ease,
-        background 0.24s ease,
-        box-shadow 0.24s ease;
+    display: flex;
+    min-height: 168px;
 }
 
-.silva-chamber::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.18), transparent 50%),
-        linear-gradient(180deg, transparent, rgba(107, 79, 91, 0.03));
-    pointer-events: none;
+.silva-chamber__link {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: inherit;
+    padding: 1.35rem 0 1.1rem;
+    border-bottom: 1px solid var(--mus-border, rgba(107, 79, 91, 0.16));
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 0.18s ease;
 }
 
-.silva-chamber:hover,
-.silva-chamber:focus-within {
-    transform: translateY(-3px);
-    border-color: rgba(107, 79, 91, 0.24);
-    background:
-        radial-gradient(circle at top right, rgba(137, 168, 138, 0.16), transparent 38%),
-        linear-gradient(180deg, rgba(255, 250, 247, 0.84), rgba(246, 240, 235, 0.97));
-    box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.38),
-        0 24px 40px rgba(84, 68, 73, 0.07);
+.silva-chamber__link:hover,
+.silva-chamber__link:focus-visible {
+    border-bottom-color: var(--mus-border-strong, var(--mus-accent, #735377));
 }
 
 .silva-chamber__link:focus-visible {
-    outline: 2px solid color-mix(in srgb, #7a9678 48%, var(--orchid-accent) 52%);
-    outline-offset: -2px;
-    border-radius: 18px;
+    outline: 2px solid var(--mus-focus, var(--focus-ring-strong, #735377));
+    outline-offset: 3px;
 }
 
 .silva-chamber__frame {
     position: relative;
     z-index: 1;
     display: grid;
-    gap: 0.55rem;
-    min-height: 100%;
-    padding-bottom: 2.1rem;
+    flex: 1 1 auto;
+    align-content: start;
+    gap: 0.7rem;
+    min-height: 0;
 }
 
 .silva-chamber__meta {
@@ -3883,23 +3864,24 @@ body:has(.musnotes-index) .main {
 
 .silva-chamber__title {
     margin: 0;
-    font-family: "Gabriela", Georgia, "Times New Roman", serif;
-    font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+    font-family: var(--mus-font-heading, "Gabriela", Georgia, "Times New Roman", serif);
+    font-size: clamp(1.5625rem, 1.9vw, 1.8125rem);
     font-weight: 400;
     line-height: 1.15;
-    color: #3f383d;
+    color: var(--mus-heading, #735377);
     text-decoration: underline;
     text-decoration-color: transparent;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.15em;
-    transition: color 0.22s ease, text-decoration-color 0.22s ease;
+    transition: color 0.18s ease, text-decoration-color 0.18s ease;
 }
 
 .silva-chamber__summary {
     margin: 0;
+    font-family: var(--mus-font-reading, "Alice", Georgia, "Times New Roman", serif);
     font-size: 0.94rem;
-    line-height: 1.78;
-    color: #7b7078;
+    line-height: 1.68;
+    color: var(--mus-text, #4e3f50);
     display: -webkit-box;
     line-clamp: 4;
     -webkit-box-orient: vertical;
@@ -3913,18 +3895,24 @@ body:has(.musnotes-index) .main {
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    padding-top: 0.9rem;
-    border-top: 1px solid rgba(107, 79, 91, 0.1);
+    margin-top: auto;
+    padding-top: 0.5rem;
 }
 
 .silva-chamber__count {
-    font-size: 0.76rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #9a8d96;
+    font-family: var(--mus-font-reading, "Alice", Georgia, "Times New Roman", serif);
+    font-size: 0.9rem;
+    line-height: 1.35;
+    color: var(--mus-muted, #6f5b72);
 }
 
-.silva-chamber__link,
+@media (prefers-reduced-motion: reduce) {
+    .silva-chamber__link,
+    .silva-chamber__title {
+        transition: none;
+    }
+}
+
 .silva-fragment__link {
     position: absolute;
     inset: 0;
@@ -4042,11 +4030,11 @@ body:has(.musnotes-index) .main {
     overflow: hidden;
 }
 
-.silva-chamber:hover .silva-chamber__title,
-.silva-chamber:focus-within .silva-chamber__title,
+.silva-chamber__link:hover .silva-chamber__title,
+.silva-chamber__link:focus-visible .silva-chamber__title,
 .silva-fragment:hover .silva-fragment__title,
 .silva-fragment:focus-within .silva-fragment__title {
-    color: #6f5665;
+    color: var(--mus-accent, #735377);
     text-decoration-color: currentColor;
 }
 
@@ -4073,45 +4061,15 @@ body:has(.musnotes-index) .main {
     border-left-color: rgba(214, 168, 188, 0.13);
 }
 
-:root[data-theme="dark"] .silva-chamber {
-    background:
-        radial-gradient(circle at top right, rgba(118, 145, 117, 0.14), transparent 40%),
-        linear-gradient(180deg, rgba(28, 25, 30, 0.96), rgba(22, 20, 24, 0.94));
-    border-color: rgba(214, 168, 188, 0.15);
-    box-shadow:
-        inset 0 1px 0 rgba(255, 245, 235, 0.05),
-        0 20px 36px rgba(0, 0, 0, 0.24);
-}
-
-:root[data-theme="dark"] .silva-chamber::before {
-    background:
-        linear-gradient(135deg, rgba(246, 234, 220, 0.05), transparent 54%),
-        linear-gradient(180deg, transparent, rgba(7, 5, 8, 0.22));
-}
-
-:root[data-theme="dark"] .silva-chamber:hover,
-:root[data-theme="dark"] .silva-chamber:focus-within {
-    border-color: rgba(214, 168, 188, 0.24);
-    background:
-        radial-gradient(circle at top right, rgba(118, 145, 117, 0.18), transparent 42%),
-        linear-gradient(180deg, rgba(34, 30, 36, 0.98), rgba(24, 21, 27, 0.96));
-    box-shadow:
-        inset 0 1px 0 rgba(255, 245, 235, 0.06),
-        0 24px 42px rgba(0, 0, 0, 0.3);
-}
-
-:root[data-theme="dark"] .silva-chamber__link:focus-visible,
 :root[data-theme="dark"] .silva-fragment__link:focus-visible {
     outline-color: color-mix(in srgb, #9fc49f 36%, var(--orchid-accent) 64%);
 }
 
-:root[data-theme="dark"] .silva-chamber__footer,
 :root[data-theme="dark"] .silva-fragment,
 :root[data-theme="dark"] .silva-fragment:last-child {
     border-color: rgba(214, 168, 188, 0.12);
 }
 
-:root[data-theme="dark"] .silva-chamber__count,
 :root[data-theme="dark"] .silva-fragment__index,
 :root[data-theme="dark"] .silva-fragment__meta {
     color: #aa9ca5;
@@ -4122,13 +4080,10 @@ body:has(.musnotes-index) .main {
 }
 
 :root[data-theme="dark"] .silva-archive__section-title,
-:root[data-theme="dark"] .silva-chamber__title,
 :root[data-theme="dark"] .silva-fragment__title {
     color: #f0e6eb;
 }
 
-:root[data-theme="dark"] .silva-chamber:hover .silva-chamber__title,
-:root[data-theme="dark"] .silva-chamber:focus-within .silva-chamber__title,
 :root[data-theme="dark"] .silva-fragment:hover .silva-fragment__title,
 :root[data-theme="dark"] .silva-fragment:focus-within .silva-fragment__title {
     color: #d8bdc9;
@@ -4181,23 +4136,29 @@ body:has(.musnotes-index) .main {
 
     .silva-archive__chamber-grid {
         grid-template-columns: 1fr;
-        gap: 0.88rem;
+        row-gap: 0.2rem;
     }
 
     .silva-chamber {
-        border-radius: 14px;
-        padding: 0.95rem;
+        min-height: 145px;
+    }
+
+    .silva-chamber__link {
+        padding: 1.15rem 0 0.95rem;
+    }
+
+    .silva-chamber__title {
+        font-size: clamp(1.375rem, 6vw, 1.5625rem);
     }
 
     .silva-fragment {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(1.75rem, 2.1rem) minmax(0, 1fr);
         gap: 0.55rem;
         padding-top: 0.95rem;
         padding-bottom: 0.95rem;
     }
 
     .silva-fragment__index {
-        order: 2;
         font-size: 0.68rem;
     }
 }
@@ -4927,7 +4888,7 @@ body:has(.musnotes-index) .main {
 }
 
 .post-content .table-wrapper > table td em {
-    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    font-family: var(--mus-font-reading, "Alice"), Georgia, "Times New Roman", serif;
     font-style: italic;
     font-size: 1.05em;
     font-weight: 500;
@@ -6574,6 +6535,10 @@ body:has(.musnotes-index) .main {
     padding: 1.4rem 0 3.5rem;
 }
 
+.library-page {
+    padding-top: 0.5rem;
+}
+
 .library-page__inner,
 .library-links__inner {
     width: 100%;
@@ -6635,7 +6600,7 @@ body:has(.musnotes-index) .main {
     justify-content: center;
     justify-items: center;
     gap: 2rem;
-    margin-top: 1.6rem;
+    margin-top: 0.7rem;
 }
 
 .library-card {
@@ -6935,6 +6900,10 @@ body:has(.musnotes-index) .main {
         width: min(100%, calc(100% - 1rem));
         padding-top: 1rem;
         padding-bottom: 2.6rem;
+    }
+
+    .library-page {
+        padding-top: 0.4rem;
     }
 
     .library-page__hero,

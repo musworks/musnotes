@@ -14,17 +14,17 @@
         {{- $noteLabel := cond (eq $sectionCount 1) $noteLabelSingular $noteLabelPlural -}}
         {{- $sectionSummary := ((.Description | default .Summary) | plainify | htmlUnescape | replaceRE "\\s+" " ") -}}
         <article class="silva-chamber">
-          <div class="silva-chamber__frame">
-            <p class="silva-chamber__meta">{{ $chamberLabel }}</p>
-            <h3 class="silva-chamber__title">{{ .Title }}</h3>
-            {{- with $sectionSummary }}
-            <p class="silva-chamber__summary">{{ . }}</p>
-            {{- end }}
-          </div>
-          <footer class="silva-chamber__footer">
-            <span class="silva-chamber__count">{{ $sectionCount }} {{ $noteLabel }}</span>
-          </footer>
-          <a class="silva-chamber__link" aria-label="{{ printf "%s %s" $chamberLabel (.Title | plainify) }}" href="{{ .RelPermalink }}"></a>
+          <a class="silva-chamber__link" aria-label="{{ printf "%s %s, %d %s" $chamberLabel (.Title | plainify) $sectionCount $noteLabel }}" href="{{ .RelPermalink }}">
+            <div class="silva-chamber__frame">
+              <h3 class="silva-chamber__title">{{ .Title }}</h3>
+              {{- with $sectionSummary }}
+              <p class="silva-chamber__summary">{{ . }}</p>
+              {{- end }}
+            </div>
+            <footer class="silva-chamber__footer">
+              <span class="silva-chamber__count">{{ $sectionCount }} {{ $noteLabel }}</span>
+            </footer>
+          </a>
         </article>
         {{- end }}
       </div>
