@@ -5,6 +5,8 @@
 {{- $default_icon := "mus-logo.png" -}}
 {{- $logo_icon := $configured_icon | default $default_icon -}}
 {{- $lang := .Lang -}}
+{{- $isMusnotes := false -}}
+{{- $isMusnotes = in .RelPermalink "/digital-garden/musnotes/" -}}
 {{- $muscryptURL := site.Params.externalLinks.muscrypt -}}
 {{- $pageTranslations := dict -}}
 {{- $searchLink := "" -}}
@@ -27,7 +29,7 @@
 {{- $headerID := printf "nav-drawer-%s" .Language.Lang -}}
 
 <header class="header">
-    <nav class="header-nav" aria-label="Primary">
+    <nav class="header-nav" aria-label="Primary"{{ if $isMusnotes }} data-ui-attr="aria-label" data-ui-id="Navigasi utama" data-ui-en="Primary"{{ end }}>
         <div class="nav-start">
             <div class="logo">
                 {{- if site.Title }}
@@ -64,7 +66,7 @@
         </div>
 
         <div class="nav-center-shell" data-nav-scroll-shell>
-            <button class="nav-pan nav-pan--left" type="button" data-nav-pan="left" aria-label="{{ cond (eq $lang "id") "Geser navigasi ke kiri" "Scroll navigation left" }}" disabled>
+            <button class="nav-pan nav-pan--left" type="button" data-nav-pan="left" aria-label="{{ cond (eq $lang "id") "Geser navigasi ke kiri" "Scroll navigation left" }}"{{ if $isMusnotes }} data-ui-attr="aria-label" data-ui-id="Geser navigasi ke kiri" data-ui-en="Scroll navigation left"{{ end }} disabled>
                 <span aria-hidden="true">&lsaquo;</span>
             </button>
 
@@ -107,7 +109,7 @@
                             <circle cx="11" cy="11" r="7"></circle>
                             <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
                         </svg>
-                        <span class="nav-link__label">{{- .Name -}}</span>
+                        <span class="nav-link__label"{{ if and $isMusnotes $is_search }} data-ui-text data-ui-id="Cari" data-ui-en="Search"{{ end }}>{{- .Name -}}</span>
                         {{- else }}
                         <span class="nav-link__label">{{- .Name -}}</span>
                         {{- end }}
@@ -125,7 +127,7 @@
                 </ul>
             </div>
 
-            <button class="nav-pan nav-pan--right" type="button" data-nav-pan="right" aria-label="{{ cond (eq $lang "id") "Geser navigasi ke kanan" "Scroll navigation right" }}" disabled>
+            <button class="nav-pan nav-pan--right" type="button" data-nav-pan="right" aria-label="{{ cond (eq $lang "id") "Geser navigasi ke kanan" "Scroll navigation right" }}"{{ if $isMusnotes }} data-ui-attr="aria-label" data-ui-id="Geser navigasi ke kanan" data-ui-en="Scroll navigation right"{{ end }} disabled>
                 <span aria-hidden="true">&rsaquo;</span>
             </button>
         </div>
@@ -133,18 +135,23 @@
         <div class="nav-end">
             <div class="nav-controls">
                 {{- if $searchLink }}
-                <a href="{{ $searchLink }}" class="nav-search-shortcut" accesskey="/" aria-label="{{ $searchTitle }}" title="{{ $searchTitle }} (Alt + /)">
+                <a href="{{ $searchLink }}" class="nav-search-shortcut" accesskey="/" aria-label="{{ $searchTitle }}" title="{{ $searchTitle }} (Alt + /)"{{ if $isMusnotes }} data-ui-attr="aria-label" data-ui-id="Cari" data-ui-en="Search" data-ui-title-id="Cari (Alt + /)" data-ui-title-en="Search (Alt + /)"{{ end }}>
                     <svg class="nav-link__icon nav-link__icon--search" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
                         <circle cx="11" cy="11" r="7"></circle>
                         <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <span class="visually-hidden">{{- $searchTitle -}}</span>
+                    <span class="visually-hidden"{{ if $isMusnotes }} data-ui-text data-ui-id="Cari" data-ui-en="Search"{{ end }}>{{- $searchTitle -}}</span>
                 </a>
                 {{- end }}
 
-                {{- if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) }}
+                {{- if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) $isMusnotes }}
+                <ul class="lang-menu lang-menu--desktop" aria-label="Bahasa">
+                    <li><button class="lang-link" type="button" data-interface-language-choice="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button></li>
+                    <li><button class="lang-link" type="button" data-interface-language-choice="en" aria-pressed="false" aria-label="English">EN</button></li>
+                </ul>
+                {{- else if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) }}
                     {{- with site.Home.AllTranslations }}
                     <ul class="lang-menu lang-menu--desktop" aria-label="Language switcher">
                         {{- range $translation := . }}
@@ -193,8 +200,8 @@
                 {{- end }}
 
                 <button class="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="{{ $headerID }}"
-                    aria-label="Open menu">
-                    <span class="visually-hidden">Menu</span>
+                    aria-label="Open menu"{{ if $isMusnotes }} data-ui-attr="aria-label" data-ui-id="Buka menu" data-ui-en="Open menu"{{ end }}>
+                    <span class="visually-hidden"{{ if $isMusnotes }} data-ui-text data-ui-id="Menu" data-ui-en="Menu"{{ end }}>Menu</span>
                     <span class="nav-menu-toggle__lines" aria-hidden="true">
                         <span></span>
                         <span></span>
@@ -210,7 +217,7 @@
 <div id="{{ $headerID }}" class="nav-drawer" hidden>
     <div class="nav-drawer__panel">
         <div class="nav-drawer__section nav-drawer__section--menu">
-            <ul class="menu menu--drawer" aria-label="Mobile navigation">
+            <ul class="menu menu--drawer" aria-label="Navigasi mobile"{{ if $isMusnotes }} data-ui-attr="aria-label" data-ui-id="Navigasi mobile" data-ui-en="Mobile navigation"{{ end }}>
                 {{- range site.Menus.main }}
                 {{- $href := .URL }}
                 {{- if not (findRE "://" .URL) }}
@@ -248,7 +255,7 @@
                             <circle cx="11" cy="11" r="7"></circle>
                             <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
                         </svg>
-                        <span class="nav-link__label">{{- .Name -}}</span>
+                        <span class="nav-link__label"{{ if and $isMusnotes $is_search }} data-ui-text data-ui-id="Cari" data-ui-en="Search"{{ end }}>{{- .Name -}}</span>
                         {{- else }}
                         <span class="nav-link__label">{{- .Name -}}</span>
                         {{- end }}
@@ -266,7 +273,15 @@
             </ul>
         </div>
 
-        {{- if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) }}
+        {{- if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) $isMusnotes }}
+        <div class="nav-drawer__section nav-drawer__section--meta">
+            <p class="nav-drawer__eyebrow"><span data-ui-text data-ui-id="Bahasa" data-ui-en="Language">Bahasa</span></p>
+            <ul class="lang-menu lang-menu--mobile" aria-label="Bahasa">
+                <li><button class="lang-link" type="button" data-interface-language-choice="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button></li>
+                <li><button class="lang-link" type="button" data-interface-language-choice="en" aria-pressed="false" aria-label="English">EN</button></li>
+            </ul>
+        </div>
+        {{- else if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) }}
             {{- with site.Home.AllTranslations }}
             <div class="nav-drawer__section nav-drawer__section--meta">
                 <p class="nav-drawer__eyebrow">{{ cond (eq site.Language.Lang "en") "Language" "Bahasa" }}</p>

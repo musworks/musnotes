@@ -1,4 +1,5 @@
 {{- define "main" }}
+{{- if and (eq .Section "digital-garden") (hasSuffix .RelPermalink "/digital-garden/") }}
 {{- $musnotesPage := .Site.GetPage "section" (printf "%s/%s" .Section "musnotes") -}}
 {{- $silvaNigraPage := .Site.GetPage "section" (printf "%s/%s" .Section "silva-nigra") -}}
 <section class="garden-landing" aria-label="{{ cond (eq site.Language.Lang "id") "Bagian Digital Garden" "Digital Garden sections" }}">
@@ -32,4 +33,7 @@
     </div>
   </div>
 </section>
+{{- else }}
+{{- partial "digital-garden-section.html" . }}
+{{- end }}
 {{- end }}

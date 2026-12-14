@@ -1,6 +1,21 @@
 /* Herbarium Lavender theme experiment.
    Keep this scoped so the classic UI can remain the stable default. */
 
+html[data-musnotes-ui-loading="true"] body { visibility: hidden; }
+html[data-musnotes-ui="true"] .lang-menu [data-interface-language-choice] {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+html[data-musnotes-ui="true"] .lang-menu [data-interface-language-choice]:focus-visible {
+    outline: 2px solid var(--mus-nav-active, currentColor);
+    outline-offset: 3px;
+}
+
 /* === Tokens === */
 
 html[data-mus-theme="herbarium-lavender"] {

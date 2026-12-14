@@ -1,71 +1,19 @@
-{{- $notes := .RegularPagesRecursive.ByDate.Reverse -}}
-{{- $paginator := .Paginate $notes -}}
+{{- $idSite := hugo.Sites.Default -}}
+{{- $musnotes := $idSite.GetPage "/digital-garden/musnotes" -}}
+{{- $sections := slice -}}
+{{- with $musnotes -}}
+  {{- $sections = .Sections.ByWeight -}}
+{{- end -}}
 {{- $lang := site.Language.Lang -}}
-{{- $emptyCopy := cond (eq $lang "id") "Catatan di ruang belum ada dalam bahasa inggris." "English notes are still being cultivated. The Indonesian index contains the current field notes." -}}
-{{- $emptyLinkLabel := cond (eq $lang "id") "Kembali nanti" "Open Indonesian index" -}}
-{{- $idTranslations := where .AllTranslations "Lang" "id" -}}
-{{- $idPage := cond (gt (len $idTranslations) 0) (index $idTranslations 0) nil -}}
+{{- $noteLabelPlural := cond (eq $lang "id") "catatan" "notes" -}}
+{{- $noteLabelSingular := cond (eq $lang "id") "catatan" "note" -}}
 
-<section class="musnotes-index" aria-label="{{ cond (eq $lang "id") "Catatan" "Notes" }}">
-  <div class="musnotes-index__inner">
-    {{- if gt (len $paginator.Pages) 0 }}
-    <div class="musnotes-notes" role="list">
-      {{- range $paginator.Pages }}
-      {{- $topic := "" -}}
-      {{- with .Params.categories }}
-        {{- $topic = index . 0 -}}
-      {{- end }}
-      {{- $summary := ((.Description | default .Summary) | plainify | htmlUnescape | replaceRE "\\s+" " ") -}}
-      <article class="musnotes-note" role="listitem">
-        <div class="musnotes-note__body">
-          <div class="musnotes-note-meta">
-            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
-            {{- with $topic }}
-            <span class="musnotes-note-meta__separator" aria-hidden="true">&middot;</span>
-            <span class="musnotes-note-meta__category">{{ . }}</span>
-            {{- end }}
-          </div>
-          <h2 class="musnotes-note-title">{{ .Title }}</h2>
-          {{- if and (ne (.Param "hideSummary") true) $summary }}
-          <p class="musnotes-note-summary">{{ $summary }}{{ if .Truncated }}...{{ end }}</p>
-          {{- end }}
-        </div>
-        <a class="musnotes-note-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .RelPermalink }}"></a>
-      </article>
-      {{- end }}
-    </div>
-    {{- else }}
-    <section class="musnotes-empty" aria-live="polite">
-      <p class="musnotes-empty__copy">{{ $emptyCopy }}</p>
-      {{- with $idPage }}
-      {{- if ne $lang "id" }}
-      <a class="musnotes-empty__link" href="{{ .RelPermalink }}">{{ $emptyLinkLabel }}</a>
-      {{- end }}
-      {{- end }}
+<section class="silva-archive musnotes-index" aria-label="{{ cond (eq $lang "id") "Subbagian Musnotes" "Musnotes subsections" }}" data-ui-attr="aria-label" data-ui-id="Subbagian Musnotes" data-ui-en="Musnotes subsections">
+  <div class="silva-archive__inner">
+    {{- if gt (len $sections) 0 }}
+    <section class="silva-archive__chambers" aria-label="{{ cond (eq $lang "id") "Direktori subbagian" "Subsection directory" }}" data-ui-attr="aria-label" data-ui-id="Direktori subbagian" data-ui-en="Subsection directory">
+      {{- partial "editorial_section_cards.html" (dict "sections" $sections "noteLabelPlural" $noteLabelPlural "noteLabelSingular" $noteLabelSingular "sectionLabel" (cond (eq $lang "id") "Subbagian" "Subsection") "musnotes" true) -}}
     </section>
-    {{- end }}
-
-    {{- if gt $paginator.TotalPages 1 }}
-    <footer class="page-footer">
-      <nav class="pagination">
-        {{- if $paginator.HasPrev }}
-        <a class="prev" href="{{ $paginator.Prev.URL | absURL }}">
-          &laquo;&nbsp;{{ i18n "prev_page" }}&nbsp;
-          {{- if (.Param "ShowPageNums") }}
-          {{- sub $paginator.PageNumber 1 }}/{{ $paginator.TotalPages }}
-          {{- end }}
-        </a>
-        {{- end }}
-        {{- if $paginator.HasNext }}
-        <a class="next" href="{{ $paginator.Next.URL | absURL }}">
-          {{- i18n "next_page" }}&nbsp;
-          {{- if (.Param "ShowPageNums") }}
-          {{- add 1 $paginator.PageNumber }}/{{ $paginator.TotalPages }}
-          {{- end }}&nbsp;&raquo;
-        </a>
-        {{- end }}
-      </nav>
-    </footer>
     {{- end }}
   </div>
 </section>

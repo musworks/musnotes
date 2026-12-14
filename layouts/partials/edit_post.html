@@ -1,0 +1,14 @@
+{{- if and (or .Params.editPost.URL site.Params.editPost.URL) (not (.Param "editPost.disabled")) -}}
+{{- $fileUrlPath := path.Join .File.Path }}
+{{- $editText := .Params.editPost.Text | default (site.Params.editPost.Text | default (i18n "edit_post" | default "Edit")) -}}
+{{- $isMusnotes := in .RelPermalink "/digital-garden/musnotes/" -}}
+
+{{- if or .Params.author site.Params.author (.Param "ShowReadingTime") (not .Date.IsZero) .IsTranslated }}&nbsp;|&nbsp;{{- end -}}
+<span>
+    <a href="{{ .Params.editPost.URL | default site.Params.editPost.URL }}{{ if .Params.editPost.appendFilePath | default ( site.Params.editPost.appendFilePath | default false ) }}/{{ $fileUrlPath }}{{ end }}" rel="noopener noreferrer edit" target="_blank">
+        {{- if and $isMusnotes (not (or .Params.editPost.Text site.Params.editPost.Text)) -}}
+        <span data-ui-text data-ui-id="Sunting" data-ui-en="Edit">Sunting</span>
+        {{- else -}}{{- $editText -}}{{- end -}}
+    </a>
+</span>
+{{- end }}

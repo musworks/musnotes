@@ -1,0 +1,24 @@
+{{- $noteLabelPlural := .noteLabelPlural -}}
+{{- $noteLabelSingular := .noteLabelSingular -}}
+{{- $sectionLabel := .sectionLabel -}}
+<div class="silva-archive__chamber-grid">
+  {{- range .sections }}
+  {{- $sectionCount := len .RegularPagesRecursive -}}
+  {{- $noteLabel := cond (eq $sectionCount 1) $noteLabelSingular $noteLabelPlural -}}
+  {{- $englishNoteLabel := cond (eq $sectionCount 1) "note" "notes" -}}
+  {{- $sectionSummary := ((.Description | default .Summary) | plainify | htmlUnescape | replaceRE "\\s+" " ") -}}
+  <article class="silva-chamber">
+    <a class="silva-chamber__link" aria-label="{{ printf "%s %s, %d %s" $sectionLabel (.Title | plainify) $sectionCount $noteLabel }}"{{ if $.musnotes }} data-ui-attr="aria-label" data-ui-id="{{ printf "Subbagian %s, %d catatan" (.Title | plainify) $sectionCount }}" data-ui-en="{{ printf "Subsection %s, %d %s" (.Title | plainify) $sectionCount $englishNoteLabel }}"{{ end }} href="{{ .RelPermalink }}">
+      <div class="silva-chamber__frame">
+        <h3 class="silva-chamber__title">{{ .Title }}</h3>
+        {{- with $sectionSummary }}
+        <p class="silva-chamber__summary">{{ . }}</p>
+        {{- end }}
+      </div>
+      <footer class="silva-chamber__footer">
+        <span class="silva-chamber__count"{{ if $.musnotes }} data-ui-text data-ui-id="{{ printf "%d catatan" $sectionCount }}" data-ui-en="{{ printf "%d %s" $sectionCount $englishNoteLabel }}"{{ end }}>{{ $sectionCount }} {{ $noteLabel }}</span>
+      </footer>
+    </a>
+  </article>
+  {{- end }}
+</div>

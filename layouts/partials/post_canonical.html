@@ -1,0 +1,13 @@
+{{ if and (.Params.canonicalURL) (.Params.ShowCanonicalLink ) -}}
+{{ $url := urls.Parse .Params.canonicalURL }}
+{{- $canonicalText := (site.Params.CanonicalLinkText | default .Params.CanonicalLinkText) | default "Originally published at" -}}
+{{- $isMusnotes := in .RelPermalink "/digital-garden/musnotes/" -}}
+
+{{- if or .Params.author site.Params.author (.Param "ShowReadingTime") (not .Date.IsZero) .IsTranslated (or .Params.editPost.URL site.Params.editPost.URL) }}&nbsp;|&nbsp;{{- end -}}
+<span>
+    {{- if and $isMusnotes (not (or site.Params.CanonicalLinkText .Params.CanonicalLinkText)) -}}
+    <span data-ui-text data-ui-id="Pertama kali diterbitkan di" data-ui-en="Originally published at">Pertama kali diterbitkan di</span>
+    {{- else -}}{{- $canonicalText -}}{{- end -}}
+    &nbsp;<a href="{{ trim .Params.canonicalURL " " }}" title="{{ trim .Params.canonicalURL " " }}" target="_blank" rel="noopener noreferrer">{{ $url.Host }}</a>
+</span>
+{{- end }}

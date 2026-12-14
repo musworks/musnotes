@@ -8,26 +8,7 @@
   <div class="silva-archive__inner">
     {{- if gt (len $sectionPages) 0 }}
     <section class="silva-archive__chambers" aria-label="{{ cond (eq site.Language.Lang "id") "Ruang arsip" "Archive chambers" }}">
-      <div class="silva-archive__chamber-grid">
-        {{- range $sectionPages }}
-        {{- $sectionCount := len .RegularPagesRecursive -}}
-        {{- $noteLabel := cond (eq $sectionCount 1) $noteLabelSingular $noteLabelPlural -}}
-        {{- $sectionSummary := ((.Description | default .Summary) | plainify | htmlUnescape | replaceRE "\\s+" " ") -}}
-        <article class="silva-chamber">
-          <a class="silva-chamber__link" aria-label="{{ printf "%s %s, %d %s" $chamberLabel (.Title | plainify) $sectionCount $noteLabel }}" href="{{ .RelPermalink }}">
-            <div class="silva-chamber__frame">
-              <h3 class="silva-chamber__title">{{ .Title }}</h3>
-              {{- with $sectionSummary }}
-              <p class="silva-chamber__summary">{{ . }}</p>
-              {{- end }}
-            </div>
-            <footer class="silva-chamber__footer">
-              <span class="silva-chamber__count">{{ $sectionCount }} {{ $noteLabel }}</span>
-            </footer>
-          </a>
-        </article>
-        {{- end }}
-      </div>
+      {{- partial "editorial_section_cards.html" (dict "sections" $sectionPages "noteLabelPlural" $noteLabelPlural "noteLabelSingular" $noteLabelSingular "sectionLabel" $chamberLabel) -}}
     </section>
     {{- end }}
 

@@ -5,15 +5,20 @@
 <!DOCTYPE html>
 {{- $theme := site.Params.defaultTheme | default "auto" }}
 {{- $musTheme := site.Params.musTheme | default "" }}
+{{- $isMusnotes := false -}}
+{{- $isMusnotes = in .RelPermalink "/digital-garden/musnotes/" -}}
 {{- if eq $theme "dark" }}
-<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="dark"{{ with $musTheme }} data-mus-theme="{{ . }}"{{ end }}>
+<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="dark"{{ if $isMusnotes }} data-musnotes-ui="true"{{ end }}{{ with $musTheme }} data-mus-theme="{{ . }}"{{ end }}>
 {{- else if eq $theme "light" }}
-<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="light"{{ with $musTheme }} data-mus-theme="{{ . }}"{{ end }}>
+<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="light"{{ if $isMusnotes }} data-musnotes-ui="true"{{ end }}{{ with $musTheme }} data-mus-theme="{{ . }}"{{ end }}>
 {{- else }}
-<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="auto"{{ with $musTheme }} data-mus-theme="{{ . }}"{{ end }}>
+<html lang="{{ site.Language }}" dir="{{ .Language.Direction | default "auto" }}" data-theme="auto"{{ if $isMusnotes }} data-musnotes-ui="true"{{ end }}{{ with $musTheme }} data-mus-theme="{{ . }}"{{ end }}>
 {{- end }}
 
 <head>
+    {{- if $isMusnotes }}
+    <script>try{const saved=localStorage.getItem("musnotes-interface-language");document.documentElement.dataset.uiLanguage=saved==="en"?"en":"id";document.documentElement.dataset.musnotesUiLoading="true";}catch(e){document.documentElement.dataset.uiLanguage="id";document.documentElement.dataset.musnotesUiLoading="true";}</script>
+    {{- end }}
     {{- partial "head.html" . }}
 </head>
 
@@ -22,12 +27,12 @@
 {{- else }}
 <body id="top">
 {{- end }}
-    <a class="skip-link" href="#main">{{ cond (eq site.Language.Lang "en") "Skip to content" "skip ke konten" }}</a>
+    <a class="skip-link" href="#main">{{ if $isMusnotes }}<span data-ui-text data-ui-id="Lewati ke konten" data-ui-en="Skip to content">Lewati ke konten</span>{{ else }}{{ cond (eq site.Language.Lang "en") "Skip to content" "skip ke konten" }}{{ end }}</a>
     {{ partialCached "header.html" . .Page -}}
     <main id="main" class="main" tabindex="-1">
         {{- block "main" . }}{{ end }}
     </main>
-    {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
+    {{ partialCached "footer.html" . .RelPermalink .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
 </body>
 
 </html>

@@ -19,9 +19,9 @@
         {{- end }}
 
         <span>
-            Powered by
+            <span data-ui-text data-ui-id="Didukung oleh" data-ui-en="Powered by">Powered by</span>
             <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a>
-            &amp; a highly evolved
+            <span data-ui-text data-ui-id="dan tema" data-ui-en="& a highly evolved">&amp; a highly evolved</span>
             <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
         </span>
     </div>
@@ -29,7 +29,7 @@
 {{- end }}
 
 {{- if (not site.Params.disableScrollToTop) }}
-<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g"{{ if in .RelPermalink "/digital-garden/musnotes/" }} data-ui-attr="aria-label" data-ui-id="ke atas" data-ui-en="go to top" data-ui-title-id="Ke atas (Alt + G)" data-ui-title-en="Go to Top (Alt + G)"{{ end }}>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
         stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
         <polyline points="17 11 12 6 7 11"></polyline>
@@ -39,6 +39,62 @@
 {{- end }}
 
 {{- partial "extend_footer.html" . }}
+
+{{- if in .RelPermalink "/digital-garden/musnotes/" }}
+<script>
+(() => {
+    const root = document.documentElement;
+    const storageKey = "musnotes-interface-language";
+    const setLanguage = (language, persist = false) => {
+        const selected = language === "en" ? "en" : "id";
+        root.dataset.uiLanguage = selected;
+        document.querySelectorAll("[data-ui-text]").forEach((element) => {
+            const value = element.dataset[selected === "en" ? "uiEn" : "uiId"];
+            if (value !== undefined) element.textContent = value;
+        });
+        document.querySelectorAll("[data-ui-attr]").forEach((element) => {
+            const attribute = element.dataset.uiAttr;
+            const value = element.dataset[selected === "en" ? "uiEn" : "uiId"];
+            if (attribute && value !== undefined) element.setAttribute(attribute, value);
+        });
+        document.querySelectorAll("[data-ui-title-id]").forEach((element) => {
+            element.title = element.dataset[selected === "en" ? "uiTitleEn" : "uiTitleId"] || element.title;
+        });
+        document.querySelectorAll("time[data-ui-date][datetime]").forEach((element) => {
+            const date = new Date(`${element.dateTime}T00:00:00Z`);
+            if (!Number.isNaN(date.valueOf()) && typeof Intl !== "undefined" && Intl.DateTimeFormat) {
+                element.textContent = new Intl.DateTimeFormat(selected === "en" ? "en-US" : "id-ID", {
+                    day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
+                }).format(date);
+            }
+        });
+        document.querySelectorAll("[data-interface-language-choice]").forEach((button) => {
+            const active = button.dataset.interfaceLanguageChoice === selected;
+            button.setAttribute("aria-pressed", String(active));
+            button.classList.toggle("is-active", active);
+        });
+        const menuToggle = document.querySelector(".nav-menu-toggle");
+        if (menuToggle) {
+            const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+            menuToggle.setAttribute("aria-label", selected === "en"
+                ? (isOpen ? "Close menu" : "Open menu")
+                : (isOpen ? "Tutup menu" : "Buka menu"));
+        }
+        if (persist) {
+            try { localStorage.setItem(storageKey, selected); } catch (error) { /* preference remains active for this page */ }
+        }
+        delete root.dataset.musnotesUiLoading;
+    };
+
+    let savedLanguage = "id";
+    try { savedLanguage = localStorage.getItem(storageKey) || "id"; } catch (error) { /* use the default */ }
+    setLanguage(savedLanguage);
+    document.querySelectorAll("[data-interface-language-choice]").forEach((button) => {
+        button.addEventListener("click", () => setLanguage(button.dataset.interfaceLanguageChoice, true));
+    });
+})();
+</script>
+{{- end }}
 
 <script>
     let menu = document.getElementById('menu');
@@ -79,7 +135,14 @@
     if (navToggle && navDrawer && navDrawerPanel) {
         const setDrawerState = (isOpen) => {
             navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-            navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+            const root = document.documentElement;
+            const interfaceLanguage = root.dataset.uiLanguage || 'id';
+            const menuLabel = root.dataset.musnotesUi === 'true'
+                ? (interfaceLanguage === 'en'
+                    ? (isOpen ? 'Close menu' : 'Open menu')
+                    : (isOpen ? 'Tutup menu' : 'Buka menu'))
+                : (isOpen ? 'Close menu' : 'Open menu');
+            navToggle.setAttribute('aria-label', menuLabel);
             document.documentElement.classList.toggle('mobile-menu-open', isOpen);
             document.body.classList.toggle('mobile-menu-open', isOpen);
             document.body.classList.toggle('nav-drawer-open', isOpen);
@@ -206,12 +269,21 @@
 
         const copybutton = document.createElement('button');
         copybutton.classList.add('copy-code');
-        copybutton.innerHTML = '{{- i18n "code_copy" | default "copy" }}';
+        const isMusnotesPage = document.documentElement.dataset.musnotesUi === 'true';
+        const copyLabels = isMusnotesPage ? { id: 'Salin', en: 'Copy' } : { id: '{{- i18n "code_copy" | default "copy" }}', en: '{{- i18n "code_copy" | default "copy" }}' };
+        const copiedLabels = isMusnotesPage ? { id: 'Tersalin!', en: 'Copied!' } : { id: '{{- i18n "code_copied" | default "copied!" }}', en: '{{- i18n "code_copied" | default "copied!" }}' };
+        const currentInterfaceLanguage = () => isMusnotesPage ? (document.documentElement.dataset.uiLanguage || 'id') : '{{ site.Language.Lang }}';
+        copybutton.innerHTML = copyLabels[currentInterfaceLanguage()];
+        if (isMusnotesPage) {
+            copybutton.dataset.uiText = '';
+            copybutton.dataset.uiId = copyLabels.id;
+            copybutton.dataset.uiEn = copyLabels.en;
+        }
 
         function copyingDone() {
-            copybutton.innerHTML = '{{- i18n "code_copied" | default "copied!" }}';
+            copybutton.innerHTML = copiedLabels[currentInterfaceLanguage()];
             setTimeout(() => {
-                copybutton.innerHTML = '{{- i18n "code_copy" | default "copy" }}';
+                copybutton.innerHTML = copyLabels[currentInterfaceLanguage()];
             }, 2000);
         }
 

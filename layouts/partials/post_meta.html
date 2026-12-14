@@ -1,15 +1,27 @@
 {{- $scratch := newScratch }}
 
 {{- if not .Date.IsZero -}}
-{{- $scratch.Add "meta" (slice (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format (default ":date_long" site.Params.DateFormat)))) }}
+{{- if in .RelPermalink "/digital-garden/musnotes/" -}}
+{{- $scratch.Add "meta" (slice (printf "<time datetime='%s' data-ui-date>%s</time>" (.Date.Format "2006-01-02") (.Date | time.Format (default ":date_long" site.Params.DateFormat)))) -}}
+{{- else -}}
+{{- $scratch.Add "meta" (slice (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format (default ":date_long" site.Params.DateFormat)))) -}}
+{{- end -}}
 {{- end }}
 
 {{- if (.Param "ShowReadingTime") -}}
-{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime)))) }}
+{{- if in .RelPermalink "/digital-garden/musnotes/" -}}
+{{- $scratch.Add "meta" (slice (printf "<span data-ui-text data-ui-id='%d menit baca' data-ui-en='%d min read'>%d menit baca</span>" .ReadingTime .ReadingTime .ReadingTime)) -}}
+{{- else -}}
+{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime)))) -}}
+{{- end -}}
 {{- end }}
 
 {{- if (.Param "ShowWordCount") -}}
-{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "words" .WordCount | default (printf "%d words" .WordCount)))) }}
+{{- if in .RelPermalink "/digital-garden/musnotes/" -}}
+{{- $scratch.Add "meta" (slice (printf "<span data-ui-text data-ui-id='%d kata' data-ui-en='%d words'>%d kata</span>" .WordCount .WordCount .WordCount)) -}}
+{{- else -}}
+{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "words" .WordCount | default (printf "%d words" .WordCount)))) -}}
+{{- end -}}
 {{- end }}
 
 {{- if not (.Param "hideAuthor") -}}
