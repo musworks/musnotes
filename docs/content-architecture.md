@@ -26,6 +26,8 @@ The relevant composition is:
 
 `content/digital-garden/musnotes/` is primarily a raw, Indonesian-language collection of notes, explorations, and unfinished work. A note does not need an English counterpart. Its raw and exploratory editorial purpose is different from Silva Nigra's curated publication role.
 
+The `digital-works/` subsection contains project-oriented entries and appears as a card in the Musnotes subsection index. Its entries are generally bilingual, though individual entries may be single-language.
+
 ### Silva Nigra
 
 `content/digital-garden/silva-nigra/` is the curated publication branch. It follows a stronger bilingual publishing convention and contains longer reflective pieces and fragments, but exceptions and drafts are allowed. Shared subject matter with Musnotes does not make two files an active Hugo translation pair.
@@ -33,10 +35,6 @@ The relevant composition is:
 ### Library
 
 `content/library/` is a personal shelf of books and other resources. Library entries have their own detail/list presentation and use library-specific metadata such as singular `category`, `topics`, `status`, `author`, and `links`. Library entries are generally bilingual, but a particular entry may remain single-language.
-
-### Projects
-
-`content/projects/` contains project-oriented entries. Projects are generally bilingual, but individual entries may be single-language. Existing project files commonly use `type: garden-note`; this is a known content-model question for future review, not a reason to move or rewrite current entries.
 
 ### Archives and utility pages
 
@@ -59,7 +57,7 @@ Branch expectations are intentionally different:
 
 - Musnotes is not required to translate every note.
 - Silva Nigra generally aims for bilingual publication, with exceptions for drafts, moved work, or editorially single-language pieces.
-- Projects and Library are generally bilingual, but single-language entries are valid.
+- Digital works and Library entries are generally bilingual, but single-language entries are valid.
 
 Draft status affects whether content is published and discoverable; it does not by itself create or remove a translation relationship. Content moved between branches can retain editorial lineage while no longer being in the same Hugo translation collection.
 
@@ -190,9 +188,9 @@ Optional/section-specific fields:
 
 Library `topics` are display metadata, not global taxonomy. Library covers may be scalar URLs, unlike the structured cover maps used by many garden articles. `description` is commonly the short resource note shown by Library templates.
 
-### Projects
+### Digital works
 
-Typical location: `content/projects/`.
+Typical location: `content/digital-garden/musnotes/digital-works/`.
 
 Existing entries commonly use `title`, `date`, boolean `draft`, `type: garden-note`, `summary`, `categories`, `tags`, `math`, and `cover`. The use of `garden-note` is template-compatible today but deserves a separate content-model review before any change is proposed.
 
@@ -225,9 +223,9 @@ The graph implementation is in `layouts/graph/section.json.json`, with the inter
 These are separate future cleanup or review items, not changes made by this document:
 
 1. `draft: draft` in `content/digital-garden/silva-nigra/art-resonance/catatan_berbunyi.en.md` should eventually be corrected to a boolean.
-2. Category values need future normalization; existing values and URLs remain unchanged until that work is approved.
+2. Category values need future normalization; current values remain unchanged. Legacy project URLs redirect to the Digital works subsection.
 3. The public `/tags/` route requires a separate editorial decision.
-4. Projects currently use `type: garden-note`, which may deserve a separate content-model review.
+4. Digital works entries currently use `type: garden-note`, which may deserve a separate content-model review.
 5. Homepage profile fallback duplication in `layouts/partials/index_profile.html` can be consolidated separately without changing the Silva Nigra-only feed.
 
 Any future implementation should first verify the affected content and templates, preserve the branch distinction, and validate that drafts, language URLs, taxonomy routes, and homepage selection remain unchanged unless explicitly in scope.

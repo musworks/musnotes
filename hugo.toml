@@ -137,9 +137,9 @@ cleanDestinationDir = true
             weight = 10
 
         [[languages.id.menu.main]]
-            name = "Digital works"
-            url = "/projects/"
-            weight = 20
+            name = "Musnotes"
+            url = "/digital-garden/musnotes/"
+            weight = 15
 
         [[languages.id.menu.main]]
             name = "Library"
@@ -215,9 +215,9 @@ cleanDestinationDir = true
             weight = 10
 
         [[languages.en.menu.main]]
-            name = "Digital works"
-            url = "/en/projects/"
-            weight = 20
+            name = "Musnotes"
+            url = "/en/digital-garden/musnotes/"
+            weight = 15
 
         [[languages.en.menu.main]]
             name = "Library"

@@ -9,6 +9,8 @@ cover:
   hiddenInList: true
   hiddenInSingle: true
 summary: "Muscrypt as an experiment in text transformation, symbolic cipher, and reflection on how writing survives within visual culture."
+aliases:
+  - /projects/muscrypt/
 categories: ["digital-works", "reflection"]
 tags: ["muscrypt", "cipher", "writing", "digital expression", "interpretation"]
 ---

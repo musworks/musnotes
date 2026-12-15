@@ -5,6 +5,8 @@ draft: false
 math: false
 type: "garden-note"
 summary: "Glosarium ringkas untuk membaca simbol, aturan inferensi, dan istilah dasar di Axiom Room."
+aliases:
+  - /projects/axiom-room-symbol-glossary/
 categories: ["logic"]
 tags: ["axiom room", "logic", "symbol glossary"]
 ---

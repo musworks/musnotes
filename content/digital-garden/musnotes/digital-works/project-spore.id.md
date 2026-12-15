@@ -5,6 +5,8 @@ draft: true
 math: false
 type: "garden-note"
 summary: "Catatan kecil tentang bagaimana Project Spore lahir dari keinginan sederhana untuk membuat sesuatu bersama tim LLM."
+aliases:
+  - /projects/project-spore/
 categories: ["projects"]
 tags: ["project-spore", "hugo", "digital-garden", "web-development"]
 ---

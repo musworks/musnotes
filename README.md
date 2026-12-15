@@ -24,7 +24,7 @@ The site is bilingual (`id` and `en`) and includes notes, essays, library entrie
 
 - `content/digital-garden/` notes and garden entries
 - `content/library/` reading notes and library pages
-- `content/projects/` project pages
+- `content/digital-garden/musnotes/digital-works/` project pages
 - `content/archives/` archive landing pages
 
 ## Deployment
