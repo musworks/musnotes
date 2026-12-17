@@ -131,10 +131,7 @@ cleanDestinationDir = true
                     name = "Digital Garden"
                     url = "/digital-garden/"
 
-        [[languages.id.menu.main]]
-            name = "Garden"
-            url = "/digital-garden/"
-            weight = 10
+
 
         [[languages.id.menu.main]]
             name = "Musnotes"
@@ -209,10 +206,7 @@ cleanDestinationDir = true
 
     
 
-        [[languages.en.menu.main]]
-            name = "Garden"
-            url = "/en/digital-garden/"
-            weight = 10
+
 
         [[languages.en.menu.main]]
             name = "Musnotes"

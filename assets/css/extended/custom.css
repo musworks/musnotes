@@ -884,7 +884,7 @@ body.mobile-menu-open {
         position: absolute;
         top: 0;
         bottom: 0.18rem;
-        width: 2.2rem;
+        width: 3.4rem;
         pointer-events: none;
         z-index: 1;
         opacity: 0;
@@ -924,8 +924,13 @@ body.mobile-menu-open {
         -webkit-overflow-scrolling: touch;
         overscroll-behavior-x: contain;
         scroll-behavior: smooth;
+        scroll-snap-type: x proximity;
         padding-block: 0.08rem 0.18rem;
         padding-inline: 0.18rem;
+    }
+
+    .nav-center .menu li {
+        scroll-snap-align: start;
     }
 
     .nav-center::-webkit-scrollbar {
@@ -1020,6 +1025,19 @@ body.mobile-menu-open {
 
     .menu--drawer .nav-link--search {
         display: none;
+    }
+}
+
+
+@media (min-width: 769px) {
+    .header-nav {
+        padding-right: 0.9rem;
+        padding-left: 0.9rem;
+        column-gap: 0.7rem;
+    }
+
+    .menu {
+        gap: clamp(0.55rem, 0.65vw, 0.7rem);
     }
 }
 
@@ -1994,8 +2012,16 @@ a {
     fill: color-mix(in srgb, var(--sage-fade) 82%, var(--main-text) 18%);
 }
 
+body:has(.garden-landing) {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
 body:has(.garden-landing) .main {
     max-width: 100%;
+    flex: 1 0 auto;
     min-height: auto;
     padding-inline: 0;
     padding-block-start: clamp(0.35rem, 0.9vw, 0.65rem);
@@ -4136,15 +4162,22 @@ body:has(.musnotes-index) .main {
 
     .silva-archive__chamber-grid {
         grid-template-columns: 1fr;
+        grid-auto-rows: auto;
         row-gap: 0.2rem;
     }
 
     .silva-chamber {
-        min-height: 145px;
+        min-height: 0;
     }
 
     .silva-chamber__link {
-        padding: 1.15rem 0 0.95rem;
+        min-height: 0;
+        padding: 1.1rem 0 0.85rem;
+    }
+
+    .silva-chamber__footer {
+        margin-top: 0.2rem;
+        padding-top: 0.3rem;
     }
 
     .silva-chamber__title {
