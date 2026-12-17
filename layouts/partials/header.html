@@ -1,9 +1,6 @@
 {{- $currentPage := . -}}
 {{- $pageURL := $currentPage.RelPermalink -}}
 {{- $label_text := (site.Params.label.text | default site.Title) -}}
-{{- $configured_icon := site.Params.label.icon -}}
-{{- $default_icon := "mus-logo.png" -}}
-{{- $logo_icon := $configured_icon | default $default_icon -}}
 {{- $lang := .Lang -}}
 {{- $isMusnotes := false -}}
 {{- $isMusnotes = in .RelPermalink "/digital-garden/musnotes/" -}}
@@ -34,31 +31,6 @@
             <div class="logo">
                 {{- if site.Title }}
                 <a class="brand-link" href="{{ "" | relLangURL }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
-                    {{- if $logo_icon }}
-                    {{- $img := resources.Get $logo_icon }}
-                    {{- if $img }}
-                        {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif") -}}
-                        {{- if hugo.IsExtended -}}
-                            {{- $processableFormats = $processableFormats | append "webp" -}}
-                        {{- end -}}
-                        {{- $prod := (hugo.IsProduction | or (eq site.Params.env "production")) }}
-                        {{- if and (in $processableFormats $img.MediaType.SubType) (eq $prod true)}}
-                            {{- if site.Params.label.iconHeight }}
-                                {{- $img = $img.Resize (printf "x%d" site.Params.label.iconHeight) }}
-                            {{ else }}
-                                {{- $img = $img.Resize "x30" }}
-                            {{- end }}
-                        {{- end }}
-                        <img class="brand-mark" src="{{ $img.Permalink }}" alt="" aria-hidden="true"
-                            height="{{- site.Params.label.iconHeight | default "30" -}}" loading="eager" decoding="async">
-                    {{- else }}
-                    {{- $fallback_icon := cond (eq $logo_icon $configured_icon) $default_icon $logo_icon -}}
-                    <img class="brand-mark" src="{{- $fallback_icon | relURL -}}" alt="" aria-hidden="true"
-                        height="{{- site.Params.label.iconHeight | default "30" -}}" loading="eager" decoding="async">
-                    {{- end -}}
-                    {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
-                        {{ site.Params.label.iconSVG | safeHTML }}
-                    {{- end -}}
                     <span class="brand-text">{{- $label_text -}}</span>
                 </a>
                 {{- end }}

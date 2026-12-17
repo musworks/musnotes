@@ -41,12 +41,12 @@ cleanDestinationDir = true
     ShowReadingTime = false
     ShowShareButtons = false
     ShowPostNavLinks = true
-    ShowBreadCrumbs = true
+    ShowBreadCrumbs = false
     ShowToc = true
     ShowWordCount = false
     ShowFullTextinRSS = true
 
-    ShowCodeCopyButtons = false
+    ShowCodeCopyButtons = true
     disableScrollToTop = false
 
     [params.externalLinks]
@@ -144,7 +144,7 @@ cleanDestinationDir = true
             weight = 25
 
         [[languages.id.menu.main]]
-            name = "Mustimere"
+            name = "Timer"
             url = "https://mustimere.musnotes.my.id/"
             weight = 40
 
@@ -219,7 +219,7 @@ cleanDestinationDir = true
             weight = 25
 
         [[languages.en.menu.main]]
-            name = "Mustimere"
+            name = "Timer"
             url = "https://mustimere.musnotes.my.id/"
             weight = 40
 
