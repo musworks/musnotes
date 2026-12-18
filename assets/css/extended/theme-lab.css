@@ -1419,7 +1419,7 @@ html[data-mus-theme="herbarium-lavender"] .graph-inspector__local-toggle.is-acti
 
 @media (max-width: 640px) {
     html[data-mus-theme="herbarium-lavender"] .home-feed .first-entry {
-        min-height: 13.25rem;
+        min-height: 0;
         padding-top: 0.9rem;
     }
 
