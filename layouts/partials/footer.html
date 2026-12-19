@@ -19,9 +19,9 @@
         {{- end }}
 
         <span>
-            <span data-ui-text data-ui-id="Didukung oleh" data-ui-en="Powered by">Powered by</span>
+            <span data-ui-text data-ui-id="Didukung oleh" data-ui-en="Powered by">{{ if eq .Lang "id" }}Didukung oleh{{ else }}Powered by{{ end }}</span>
             <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a>
-            <span data-ui-text data-ui-id="dan tema" data-ui-en="& a highly evolved">&amp; a highly evolved</span>
+            <span data-ui-text data-ui-id="dan tema" data-ui-en="& a highly evolved">{{ if eq .Lang "id" }}dan tema{{ else }}&amp; a highly evolved{{ end }}</span>
             <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
         </span>
     </div>

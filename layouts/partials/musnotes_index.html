@@ -2,7 +2,14 @@
 {{- $musnotes := $idSite.GetPage "/digital-garden/musnotes" -}}
 {{- $sections := slice -}}
 {{- with $musnotes -}}
-  {{- $sections = .Sections.ByWeight -}}
+  {{- range .Sections.ByWeight -}}
+    {{- $section := . -}}
+    {{- $translation := where .AllTranslations "Lang" site.Language.Lang -}}
+    {{- if gt (len $translation) 0 -}}
+      {{- $section = index $translation 0 -}}
+    {{- end -}}
+    {{- $sections = $sections | append $section -}}
+  {{- end -}}
 {{- end -}}
 {{- $lang := site.Language.Lang -}}
 {{- $noteLabelPlural := cond (eq $lang "id") "catatan" "notes" -}}

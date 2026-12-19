@@ -119,13 +119,13 @@
                 {{- end }}
 
                 {{- if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) $isMusnotes }}
-                <ul class="lang-menu lang-menu--desktop" aria-label="Bahasa">
+                <ul class="lang-menu lang-menu--desktop" aria-label="{{ cond (eq $lang "id") "Bahasa" "Language" }}" data-ui-attr="aria-label" data-ui-id="Bahasa" data-ui-en="Language">
                     <li><button class="lang-link" type="button" data-interface-language-choice="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button></li>
                     <li><button class="lang-link" type="button" data-interface-language-choice="en" aria-pressed="false" aria-label="English">EN</button></li>
                 </ul>
                 {{- else if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) }}
                     {{- with site.Home.AllTranslations }}
-                    <ul class="lang-menu lang-menu--desktop" aria-label="Language switcher">
+                    <ul class="lang-menu lang-menu--desktop" aria-label="{{ cond (eq $lang "id") "Bahasa" "Language" }}">
                         {{- range $translation := . }}
                         {{- $target := $translation.RelPermalink }}
                         {{- with index $pageTranslations $translation.Lang }}
@@ -248,7 +248,7 @@
         {{- if and (not site.Params.disableLangToggle) (hugo.IsMultilingual) $isMusnotes }}
         <div class="nav-drawer__section nav-drawer__section--meta">
             <p class="nav-drawer__eyebrow"><span data-ui-text data-ui-id="Bahasa" data-ui-en="Language">Bahasa</span></p>
-            <ul class="lang-menu lang-menu--mobile" aria-label="Bahasa">
+            <ul class="lang-menu lang-menu--mobile" aria-label="{{ cond (eq $lang "id") "Bahasa" "Language" }}" data-ui-attr="aria-label" data-ui-id="Bahasa" data-ui-en="Language">
                 <li><button class="lang-link" type="button" data-interface-language-choice="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button></li>
                 <li><button class="lang-link" type="button" data-interface-language-choice="en" aria-pressed="false" aria-label="English">EN</button></li>
             </ul>
@@ -257,7 +257,7 @@
             {{- with site.Home.AllTranslations }}
             <div class="nav-drawer__section nav-drawer__section--meta">
                 <p class="nav-drawer__eyebrow">{{ cond (eq site.Language.Lang "en") "Language" "Bahasa" }}</p>
-                <ul class="lang-menu lang-menu--mobile" aria-label="Language switcher">
+                <ul class="lang-menu lang-menu--mobile" aria-label="{{ cond (eq $lang "id") "Bahasa" "Language" }}">
                     {{- range $translation := . }}
                     {{- $target := $translation.RelPermalink }}
                     {{- with index $pageTranslations $translation.Lang }}
