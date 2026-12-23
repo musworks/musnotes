@@ -86,13 +86,13 @@ description: "Buku referensi untuk memahami motivasi, kepribadian, dan pengemban
 - `type`
   - use one of: `book`, `paper`, `tool`, `course`, or `resource`
 - `status`
-  - use one of: `owned`, `reading`, `finished`, `wishlist`, `borrowed`, or `used`
+  - use one of: `owned`, `finished`, or `used`
 - `category`
-  - broader classification buckets
+  - broader classification buckets (use Title Case)
 - `topics`
-  - narrower, specific themes or subject areas
+  - narrower, specific themes or subject areas (use Title Case)
 - `cover`
-  - image path for the cover or thumbnail
+  - image URL or path for the cover or thumbnail (currently uses external URLs; site-wide external media storage is planned later)
 - `links.gramedia`
   - Gramedia affiliate link
   - this can be left empty if no affiliate link is available yet
@@ -126,7 +126,7 @@ description: "Buku referensi untuk memahami motivasi, kepribadian, dan pengemban
 - Library is not an online store
 - write it like a personal study shelf
 - keep descriptions personal, concise, and honest
-- it is fine to mention whether the book is owned, currently being read, already finished, used as reference, or still on the wishlist
+- it is fine to mention whether the book is owned, already finished, or used as a reference
 - avoid hard-selling language such as:
   - "wajib beli"
   - "terbaik nomor satu"
@@ -176,14 +176,14 @@ description: "Salah satu pegangan utama untuk biologi umum dan titik awal yang s
 ---
 ```
 
-#### Example 3: Wishlist item
+#### Example 3: Finished item
 
 ```yaml
 ---
 title: "Molecular Biology of the Cell"
 author: "Bruce Alberts, Alexander Johnson, Julian Lewis, Martin Raff, Keith Roberts, Peter Walter"
 type: "book"
-status: "wishlist"
+status: "finished"
 category:
   - "Cell Biology"
 topics:
@@ -193,7 +193,7 @@ topics:
 cover: "/images/library/molecular-biology-of-the-cell.jpg"
 links:
   gramedia: ""
-description: "Masuk wishlist karena ingin punya referensi yang lebih dalam untuk biologi sel dan molekuler."
+description: "Referensi utama yang sudah selesai kupelajari untuk memahami biologi sel dan molekuler secara lebih mendalam."
 ---
 ```
 

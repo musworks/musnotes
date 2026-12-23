@@ -1,9 +1,9 @@
 ---
 title: "Library"
 layout: "library"
-description: "A quiet shelf of books and resources I own, use, read, or want to explore."
+description: "Rak buku dan sumber belajar pribadi yang aku miliki, gunakan, baca, atau ingin kulirik."
 cascade:
   - layout: "library"
 ---
 
-Library is a permanent shelf for books and resources that stay close to my learning, work, and curiosity.
+Library adalah rak permanen untuk buku dan sumber daya yang dekat dengan proses belajar, kerja, dan rasa ingin tahuku.

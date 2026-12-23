@@ -1,7 +1,7 @@
 ---
 title: "Berani Tidak Disukai"
 author: "Ichiro Kishimi dan Fumitake Koga"
-status: "owned"
+status: "finished"
 category: ["Psychology"]
 topics: ["Self-Development", "Happiness", "Adlerian Psychology"]
 cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020633213.jpg"

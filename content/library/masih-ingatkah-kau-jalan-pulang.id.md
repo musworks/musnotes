@@ -1,7 +1,7 @@
 ---
 title: "Masih Ingatkah Kau Jalan Pulang"
 author: "Sapardi Djoko Damono dan Rintik Sedu"
-status: "owned"
+status: "finished"
 category: ["Poetry"]
 topics: ["Poetry", "Reflection", "Love"]
 cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020638331_MASIH_INGATKAH_KAU_JALAN_PULANG_C-14_HC.jpg"

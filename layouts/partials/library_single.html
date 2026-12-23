@@ -11,9 +11,9 @@
     <div class="library-cover library-cover--detail">
       {{- with .Params.cover -}}
       {{- if reflect.IsMap . -}}
-      <img src="{{ .image }}" alt="{{ printf "Cover of %s" $.Title }}" loading="eager" decoding="async">
+      <img src="{{ .image }}" alt="{{ printf (cond (eq site.Language.Lang "id") "Sampul %s" "Cover of %s") $.Title }}" loading="eager" decoding="async">
       {{- else -}}
-      <img src="{{ . }}" alt="{{ printf "Cover of %s" $.Title }}" loading="eager" decoding="async">
+      <img src="{{ . }}" alt="{{ printf (cond (eq site.Language.Lang "id") "Sampul %s" "Cover of %s") $.Title }}" loading="eager" decoding="async">
       {{- end -}}
       {{- else -}}
       <div class="library-cover__placeholder" aria-hidden="true">{{ substr .Title 0 1 | upper }}</div>
@@ -38,7 +38,7 @@
 
         {{- with $categories -}}
         <div class="library-detail__fact">
-          <span class="library-detail__label">{{ cond (eq site.Language.Lang "id") "Category" "Category" }}</span>
+          <span class="library-detail__label">{{ cond (eq site.Language.Lang "id") "Kategori" "Category" }}</span>
           <div class="library-detail__chips">
             {{- range . -}}
             <span class="library-chip">{{ . }}</span>
@@ -49,7 +49,7 @@
 
         {{- with $topics -}}
         <div class="library-detail__fact">
-          <span class="library-detail__label">{{ cond (eq site.Language.Lang "id") "Topics" "Topics" }}</span>
+          <span class="library-detail__label">{{ cond (eq site.Language.Lang "id") "Topik" "Topics" }}</span>
           <div class="library-detail__chips">
             {{- range . -}}
             <span class="library-chip">{{ . }}</span>
@@ -61,7 +61,7 @@
 
       {{- with .Params.description -}}
       <div class="library-detail__description">
-        <h2>{{ cond (eq site.Language.Lang "id") "Description" "Description" }}</h2>
+        <h2>{{ cond (eq site.Language.Lang "id") "Deskripsi" "Description" }}</h2>
         <p>{{ . }}</p>
       </div>
       {{- end -}}
@@ -88,7 +88,7 @@
   {{- if $hasLinks -}}
   <section class="library-links" aria-labelledby="library-links-title">
     <div class="library-links__inner">
-      <h2 id="library-links-title">{{ cond (eq site.Language.Lang "id") "Where to find this" "Where to find this" }}</h2>
+      <h2 id="library-links-title">{{ cond (eq site.Language.Lang "id") "Tautan" "Where to find this" }}</h2>
       <div class="library-links__list">
         {{- range $name, $url := $links -}}
         {{- if $url -}}
@@ -99,7 +99,7 @@
         {{- end -}}
         {{- end -}}
       </div>
-      <p class="library-links__disclosure">Some links may be affiliate links. I only list resources that are relevant to my own learning or setup.</p>
+      <p class="library-links__disclosure">{{ cond (eq site.Language.Lang "id") "Beberapa tautan mungkin merupakan tautan afiliasi. Aku hanya mencantumkan sumber daya yang relevan dengan proses belajar atau kebutuhanku sendiri." "Some links may be affiliate links. I only list resources that are relevant to my own learning or setup." }}</p>
     </div>
   </section>
   {{- end -}}

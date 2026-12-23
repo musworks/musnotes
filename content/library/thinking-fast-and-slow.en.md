@@ -2,8 +2,8 @@
 title: "Thinking, Fast and Slow"
 author: "Daniel Kahneman"
 status: "owned"
-category: ["psychology", "non-fiction"]
-topics: ["psychology", "cognitive-science", "decision-making", "behavioral-economics", "rationality"]
+category: ["Psychology", "Non-Fiction"]
+topics: ["Psychology", "Cognitive Science", "Decision Making", "Behavioral Economics", "Rationality"]
 cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020637181_THINKING_FAST_AND_SLOW_C_1_4-1.jpg"
 type: "book"
 links:

@@ -1,9 +1,9 @@
 ---
 title: "Educated: A Memoir"
 author: "Tara Westover"
-status: "owned"
-category: ["memoir", "education"]
-topics: ["memoir", "education", "family", "university", "autobiography","social"]
+status: "finished"
+category: ["Memoir", "Education"]
+topics: ["Memoir", "Education", "Family", "University", "Autobiography", "Social"]
 cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020650357_educated_cov.jpg"
 type: "book"
 links:
