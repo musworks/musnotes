@@ -6753,60 +6753,20 @@ body:has(.musnotes-index) .main {
     color: var(--muted-copy-soft);
 }
 
-.library-filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem;
-    margin-top: 1.35rem;
-}
-
-.library-filter-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 2.1rem;
-    padding: 0.35rem 0.9rem;
-    border: 1px solid color-mix(in srgb, var(--border) 88%, white 12%);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.45);
-    color: var(--muted-copy);
-    font-size: 0.84rem;
-    line-height: 1.2;
-    cursor: pointer;
-    transition:
-        border-color 0.2s ease,
-        background-color 0.2s ease,
-        color 0.2s ease;
-}
-
-.library-filter-btn:hover,
-.library-filter-btn:focus-visible {
-    border-color: color-mix(in srgb, var(--orchid-accent) 28%, white 72%);
-    color: var(--primary);
-    outline: none;
-}
-
-.library-filter-btn:focus-visible {
-    box-shadow: 0 0 0 3px var(--focus-ring-soft);
-}
-
-.library-filter-btn.is-active {
-    border-color: color-mix(in srgb, var(--orchid-accent) 32%, white 68%);
-    background: color-mix(in srgb, var(--orchid-accent) 12%, white 88%);
-    color: color-mix(in srgb, var(--orchid-accent) 90%, var(--primary) 10%);
-    font-weight: 600;
-}
-
-:root[data-theme="dark"] .library-filter-btn {
-    border-color: rgba(214, 168, 188, 0.16);
-    background: rgba(255, 255, 255, 0.035);
+.library-page__note {
+    max-width: 48rem;
+    margin: 0 0 1.4rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
     color: var(--muted-copy-soft);
 }
 
-:root[data-theme="dark"] .library-filter-btn.is-active {
-    border-color: rgba(214, 168, 188, 0.38);
-    background: rgba(214, 168, 188, 0.14);
-    color: var(--primary);
+.library-page__note p {
+    margin: 0;
+}
+
+.library-page__note code {
+    font-size: 0.85em;
 }
 
 .library-grid {
@@ -6815,7 +6775,7 @@ body:has(.musnotes-index) .main {
     justify-content: center;
     justify-items: center;
     gap: 2rem;
-    margin-top: 1.35rem;
+    margin-top: 0.7rem;
 }
 
 .library-card {

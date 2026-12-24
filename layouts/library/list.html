@@ -4,24 +4,11 @@
 
 <section class="library-page" aria-label="{{ cond $isID "Koleksi Library" "Library collection" }}">
   <div class="library-page__inner">
-    <header class="library-page__hero">
-      <h1 class="library-page__title">{{ .Title }}</h1>
-      {{- with .Params.description -}}
-      <p class="library-page__subtitle">{{ . }}</p>
-      {{- end -}}
-      {{- with .Content -}}
-      <div class="library-page__intro">{{ . }}</div>
-      {{- end -}}
-    </header>
+    {{- with .Content -}}
+    <div class="library-page__note">{{ . }}</div>
+    {{- end -}}
 
     {{- if gt (len $pages) 0 -}}
-    <div class="library-filters" role="group" aria-label="{{ cond $isID "Filter berdasarkan status" "Filter by status" }}">
-      <button type="button" class="library-filter-btn is-active" data-filter="all" aria-pressed="true">{{ cond $isID "Semua" "All" }}</button>
-      <button type="button" class="library-filter-btn" data-filter="owned" aria-pressed="false">Owned</button>
-      <button type="button" class="library-filter-btn" data-filter="finished" aria-pressed="false">Finished</button>
-      <button type="button" class="library-filter-btn" data-filter="used" aria-pressed="false">Used</button>
-    </div>
-
     <div class="library-grid" role="list">
       {{- range $pages -}}
       {{- $cover := .Params.cover -}}
@@ -33,7 +20,7 @@
           {{- $coverSrc = $cover -}}
         {{- end -}}
       {{- end -}}
-      <article class="library-card" role="listitem" data-status="{{ .Params.status | default "" | urlize }}">
+      <article class="library-card" role="listitem">
         <a class="library-card__link" href="{{ .RelPermalink }}" aria-label="{{ printf "%s — %s" .Title (.Params.author | default (cond $isID "Penulis tidak diketahui" "Unknown author")) }}">
           <div class="library-cover">
             {{- if $coverSrc -}}
@@ -57,10 +44,6 @@
       </article>
       {{- end -}}
     </div>
-
-    <div class="library-page__empty library-page__empty--filtered" hidden>
-      <p>{{ cond $isID "Belum ada item dengan status ini." "No items with this status yet." }}</p>
-    </div>
     {{- else -}}
     <div class="library-page__empty">
       <p>{{ cond $isID "Belum ada item di Library." "No library items yet." }}</p>
@@ -68,37 +51,4 @@
     {{- end -}}
   </div>
 </section>
-
-{{- if gt (len $pages) 0 -}}
-<script>
-(() => {
-  const buttons = document.querySelectorAll('.library-filter-btn');
-  const cards = document.querySelectorAll('.library-card');
-  const emptyState = document.querySelector('.library-page__empty--filtered');
-  if (!buttons.length || !cards.length) return;
-
-  buttons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const filter = btn.dataset.filter;
-      buttons.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-
-      let visibleCount = 0;
-      cards.forEach((card) => {
-        const match = filter === 'all' || card.dataset.status === filter;
-        card.hidden = !match;
-        if (match) visibleCount += 1;
-      });
-
-      if (emptyState) {
-        emptyState.hidden = visibleCount > 0;
-      }
-    });
-  });
-})();
-</script>
-{{- end -}}
 {{- end -}}

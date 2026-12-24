@@ -1,9 +1,9 @@
 ---
 title: "Library"
 layout: "library"
-description: "Rak buku dan sumber belajar pribadi yang aku miliki, gunakan, baca, atau ingin kulirik."
+description: "Rak buku dan sumber belajar pribadi."
 cascade:
   - layout: "library"
 ---
 
-Library adalah rak permanen untuk buku dan sumber daya yang dekat dengan proses belajar, kerja, dan rasa ingin tahuku.
+`category` dan `topics` merupakan pengelompokan tematis yang aku susun, bukan klasifikasi resmi penerbit.
