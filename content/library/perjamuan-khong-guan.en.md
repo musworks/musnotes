@@ -1,7 +1,7 @@
 ---
 title: "Perjamuan Khong Guan"
 author: "Joko Pinurbo"
-status: "owned"
+status: "finished"
 category: ["Poetry", "Literature"]
 topics: ["Indonesian Literature", "Everyday Life", "Social Commentary", "Humor"]
 cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/perjamuan_khong_guan.jpg"
