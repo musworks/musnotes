@@ -4,7 +4,7 @@ author: "Baek Sehee"
 status: "finished"
 category: ["Non-Fiction", "Memoir", "Psychology"]
 topics: ["Depression", "Psychotherapy", "Self-Reflection", "Self-Acceptance"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786237351030.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/i_want_to_die_but_i_want_to_eat_tteokpokki.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/bSzsSgQbEf"

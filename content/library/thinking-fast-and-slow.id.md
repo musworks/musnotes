@@ -4,7 +4,7 @@ author: "Daniel Kahneman"
 status: "owned"
 category: ["Psychology", "Non-Fiction"]
 topics: ["Psychology", "Cognitive Science", "Decision Making", "Behavioral Economics", "Rationality"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020637181_THINKING_FAST_AND_SLOW_C_1_4-1.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/thinking_fast_and_slow.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/SOzxXVMmmC"

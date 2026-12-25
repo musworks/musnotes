@@ -28,7 +28,7 @@ I imagined it not as a massive, feature-heavy theme, but as a seed. Something li
 Spore doesn't try to be a finished forest. It simply tries to be a comfortable beginning.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/spore-homepage.png" alt="Project Spore Homepage Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/spore-homepage.webp" alt="Project Spore Homepage Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>homepage</em></p>
 </div>
 
@@ -71,7 +71,7 @@ Key focal points:
 Project grew from Musnotes' own aesthetic, but it doesn't have to end up as a Musnotes clone. Rather, I want Spore to be a foundation that others can reshape to fit their own needs.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/spore-proses.png" alt="Project Spore Development Process" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/spore-proses.webp" alt="Project Spore Development Process" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>spore-process</em></p>
 </div>
 

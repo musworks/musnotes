@@ -6,7 +6,7 @@ draft: false
 categories: ["strudel", "live-coding"]
 math: true
 cover:
-  image: "/images/draft_cover/001home.png"
+  image: "https://media.musnotes.my.id/webp/cover/001home.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

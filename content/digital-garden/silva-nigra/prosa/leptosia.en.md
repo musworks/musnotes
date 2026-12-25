@@ -5,7 +5,7 @@ draft: false
 type: garden-fragment
 tags: ["dialogue", "consciousness", "philosophy"]
 cover:
-  image: "/images/leptosia-dan-cafe-di-sela-neuron.png"
+  image: "https://media.musnotes.my.id/webp/cover/leptosia-dan-cafe-di-sela-neuron.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

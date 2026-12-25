@@ -4,7 +4,7 @@ author: "Tere Liye"
 status: "finished"
 category: ["Fiction", "Science Fiction", "Romance", "Drama"]
 topics: ["Love", "Memory", "Loss", "Friendship", "Disaster", "Technology", "Resilience"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/img20220905_11493451.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/hujan.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/gcHRqFbqsD"

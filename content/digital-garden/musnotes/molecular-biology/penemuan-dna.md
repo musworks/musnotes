@@ -294,7 +294,7 @@ Karena pasangan basa bersifat komplementer, satu untai DNA dapat menjadi cetakan
 
 Namun, akurasi replikasi DNA tidak hanya bergantung pada pasangan basa. Enzim-enzim replikasi dan mekanisme perbaikan kesalahan juga berperan menjaga agar informasi genetik disalin dengan sangat teliti.
 
-<img src="/images/dna-double-helix.webp" alt="Visualisasi heliks ganda DNA yang menunjukkan tulang punggung gula-fosfat, pasangan basa nitrogen, ikatan hidrogen, serta major dan minor groove." loading="lazy">
+<img src="https://media.musnotes.my.id/webp/musnotes/molecular_biology/dna-double-helix.webp" alt="Visualisasi heliks ganda DNA yang menunjukkan tulang punggung gula-fosfat, pasangan basa nitrogen, ikatan hidrogen, serta major dan minor groove." loading="lazy">
 
 {{< mus-divider >}}
 

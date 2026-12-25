@@ -38,7 +38,7 @@ Tipe telur ini biasanya mengalami **segmentasi holoblastik** atau pembelahan tot
 
 <div style="max-width: 512px; margin: 0 auto; text-align: center;">
 
-![Cleavage stages in Paracentrotus lividus](/images/Paracentrotus_lividus_cleavage_stadia.jpg)
+![Cleavage stages in Paracentrotus lividus](https://media.musnotes.my.id/webp/musnotes/embryology/Paracentrotus_lividus_cleavage_stadia.webp)
 
 <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">
 Cleavage stages in <em>Paracentrotus lividus</em> (sea urchin). Via Wikimedia Commons. Digunakan sebagai contoh visual pembelahan pada embrio dengan yolk relatif sedikit.

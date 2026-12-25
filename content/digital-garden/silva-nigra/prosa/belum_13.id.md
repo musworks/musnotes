@@ -7,7 +7,7 @@ summary: "Sekarang jam berapa?"
 type: "garden-fragment"
 categories: ["prose", "silva-nigra"]
 cover:
-  image: "/images/dialog-di-sela-neuron.png"
+  image: "https://media.musnotes.my.id/webp/cover/dialog-di-sela-neuron.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

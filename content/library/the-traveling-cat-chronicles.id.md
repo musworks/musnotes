@@ -4,7 +4,7 @@ author: "Hiro Arikawa"
 status: "finished"
 category: ["Fiction", "Contemporary Fiction"]
 topics: ["Friendship", "Human-Animal Bond", "Life", "Love", "Loss"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/product-metas/ecahl24evh.jpeg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/traveling_cat_chronicles.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/wVwjvkjlkC"

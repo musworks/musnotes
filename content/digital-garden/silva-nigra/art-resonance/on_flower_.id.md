@@ -4,7 +4,7 @@ date: 2026-06-16T00:00:00+07:00
 type: garden-fragment
 tags: ["music", "laufey", "consciousness", "my-questions"]
 cover:
-  image: "/images/sebuah-rumah-yang-dari-luar-keliatannya-kosong.png"
+  image: "https://media.musnotes.my.id/webp/cover/sebuah-rumah-yang-dari-luar-keliatannya-kosong.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

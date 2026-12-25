@@ -4,7 +4,7 @@ author: "George Orwell"
 status: "owned"
 category: ["Fiction", "Political Satire"]
 topics: ["Politics", "Power", "Revolution", "Social Inequality", "Corruption"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/Animal_Farm_cov.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/animal_farm.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/RKijOnnxbs"

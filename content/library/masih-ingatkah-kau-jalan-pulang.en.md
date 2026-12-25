@@ -4,7 +4,7 @@ author: "Sapardi Djoko Damono and Rintik Sedu"
 status: "finished"
 category: ["Poetry"]
 topics: ["Poetry", "Reflection", "Love"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020638331_MASIH_INGATKAH_KAU_JALAN_PULANG_C-14_HC.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/masih_ingatkah_kau_jalan_pulang.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/gzuLEvlyyQ"

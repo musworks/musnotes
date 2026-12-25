@@ -5,7 +5,7 @@ draft: false
 type: garden-fragment
 tags: ["species","ecology"]
 cover:
-  image: "/images/troides-helena.png"
+  image: "https://media.musnotes.my.id/webp/cover/troides-helena.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

@@ -8,7 +8,7 @@ summary: "Notes on the limits of the linear model in understanding the intersect
 categories: ["philosophy", "physics"]
 tags: ["time", "entropy", "philosophy", "memory", "identity", "perception"]
 cover:
-  image: "/images/profesor-tua.png"
+  image: "https://media.musnotes.my.id/webp/cover/profesor-tua.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---
@@ -17,7 +17,7 @@ Some time ago, I threw a simple question onto Quora about the possibility of two
 
 <div style="max-width: 500px; margin: 0 auto; text-align: center;">
 
-  ![screenshot question](/images/screenshot/pertanyaanku1.png)
+  ![screenshot question](https://media.musnotes.my.id/webp/screenshots/pertanyaanku1.webp)
 
   <p style="font-style: italic; font-size: 0.5em; color: #888; margin-top: 10px;">my question</p>
 
@@ -28,12 +28,12 @@ One of the answers I received felt quite sharp:
 
 <div style="max-width: 500px; margin: 0 auto; text-align: center;">
 
-  ![screenshot answer 1](/images/screenshot/kritiksimon1.png)
+  ![screenshot answer 1](https://media.musnotes.my.id/webp/screenshots/kritiksimon1.webp)
 </div>
 
 <div style="max-width: 500px; margin: 0 auto; text-align: center;">
 
-  ![screenshot answer 2](/images/screenshot/kritiksimon2.png)
+  ![screenshot answer 2](https://media.musnotes.my.id/webp/screenshots/kritiksimon2.webp)
 </div>
 
 Reading it felt like getting a whiteboard eraser thrown at me by an old professor. 

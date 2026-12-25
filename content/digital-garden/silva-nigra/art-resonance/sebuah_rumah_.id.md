@@ -6,7 +6,7 @@ draft: true
 summary: "karena informasi sejarah di dalam otakku terbatas, maka masa lalu yang bisa kujangkau hanya masa lalu yang sudah aku ketahui?"
 tags: ["music", "consciousness", "imagination"]
 cover:
-  image: "/images/sebuah-rumah-yang-dari-luar-keliatannya-kosong.png"
+  image: "https://media.musnotes.my.id/webp/cover/sebuah-rumah-yang-dari-luar-keliatannya-kosong.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

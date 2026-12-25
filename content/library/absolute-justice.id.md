@@ -4,7 +4,7 @@ author: "Akiyoshi Rikako"
 status: "finished"
 category: ["Fiction", "Mystery"]
 topics: ["Justice", "Morality"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786237351696.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/absolute_justice.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/FuItQZKlQa"

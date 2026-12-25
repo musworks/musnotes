@@ -4,7 +4,7 @@ author: "Stephen Hawking"
 status: "owned"
 category: ["Science"]
 topics: ["Cosmology", "Physics", "Universe"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9789792292121_a-brief-history-of-time_sejarah-singkat-waktu.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/a_brief_history_of_time.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/CmQUGgTXWt"

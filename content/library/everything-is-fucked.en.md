@@ -4,7 +4,7 @@ author: "Mark Manson"
 status: "finished"
 category: ["Non-Fiction", "Self-Help", "Philosophy"]
 topics: ["Hope", "Happiness", "Psychology", "Existentialism", "Modern Society", "Human Behavior"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/products/-xtt-0-5z0.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/everything_is_fucked.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/HXgcThpNJN"

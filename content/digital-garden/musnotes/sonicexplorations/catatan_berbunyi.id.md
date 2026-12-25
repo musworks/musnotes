@@ -6,7 +6,7 @@ draft: true
 summary: "Catatan proses memahami shared state di Sonic Pi: dari live_loop yang berjalan sendiri-sendiri, ke loop yang saling membaca dan menulis state lewat set dan get."
 categories: ["sonic-pi", "logic"]
 cover:
-  image: "/images/profesor-tua.png"
+  image: "https://media.musnotes.my.id/webp/cover/profesor-tua.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

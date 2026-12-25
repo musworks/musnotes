@@ -4,7 +4,7 @@ author: "Jostein Gaarder"
 status: "owned"
 category: ["Fiction", "Philosophical Fiction"]
 topics: ["Philosophy", "History of Philosophy", "Existence", "Identity"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/product-metas/pxn0901oe9.png"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/dunia_sophie.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/mFXFulUFdd"

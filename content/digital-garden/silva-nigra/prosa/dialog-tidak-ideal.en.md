@@ -8,7 +8,7 @@ summary: "there is a very confined place, even though there are no clear boundar
 categories: ["prose", "silva-nigra"]
 tags: ["dialogue", "consciousness", "imagination", "story"]
 cover:
-  image: "/images/dialog-di-sela-neuron.png"
+  image: "https://media.musnotes.my.id/webp/cover/dialog-di-sela-neuron.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

@@ -16,7 +16,7 @@ Seiring berkembangnya ilmu pengetahuan dan teknologi mikroskop, para ilmuwan men
 
 <div style="max-width: 400px; margin: 0 auto; text-align: center;">
 
-  ![dna chromosome](/images/genetics/Figure_10_01_03.jpg)
+  ![dna chromosome](https://media.musnotes.my.id/webp/musnotes/cell_biology/Figure_10_01_03.webp)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">ilustrasi</p>
 

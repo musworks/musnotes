@@ -5,7 +5,7 @@ type: garden-note
 draft: false
 categories: ["strudel", "live-coding"]
 cover:
-  image: "/images/profesor-tua.png"
+  image: "https://media.musnotes.my.id/webp/cover/profesor-tua.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

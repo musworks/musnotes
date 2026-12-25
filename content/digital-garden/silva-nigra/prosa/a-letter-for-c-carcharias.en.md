@@ -8,7 +8,7 @@ summary: "A letter to a great white shark, written on my birthday in 2025."
 categories: ["prose", "silva-nigra"]
 tags: ["dialogue", "consciousness", "imagination", "story"]
 cover:
-  image: "/images/caity-dan-greta.png"
+  image: "https://media.musnotes.my.id/webp/cover/caity-dan-greta.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

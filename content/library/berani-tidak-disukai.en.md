@@ -4,7 +4,7 @@ author: "Ichiro Kishimi and Fumitake Koga"
 status: "finished"
 category: ["Psychology"]
 topics: ["Self-Development", "Happiness", "Adlerian Psychology"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786020633213.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/berani_tidak_disukai.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/NhufaSwpqr"

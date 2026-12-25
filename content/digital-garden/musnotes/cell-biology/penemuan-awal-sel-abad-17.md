@@ -16,7 +16,7 @@ Ilmuwan Inggris ini adalah orang pertama yang memperkenalkan istilah bagi unit k
 
 <div style="max-width: 400px; margin: 0 auto; text-align: center;">
 
-  ![ilustrasi gabus](/images/robert_hooke/ilustrasi_gabus.png)
+  ![ilustrasi gabus](https://media.musnotes.my.id/webp/musnotes/cell_biology/ilustrasi_gabus.webp)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">ilustrasinya</p>
 
@@ -29,7 +29,7 @@ Ilmuwan Belanda yang pertama kali mengamati sel hidup. Menggunakan mikroskop len
 
 <div style="max-width: 400px; margin: 0 auto; text-align: center;">
 
-  ![ilustrasi animacules](/images/leeuwenhoek/ilustrasi_animalcules.jpg)
+  ![ilustrasi animacules](https://media.musnotes.my.id/webp/musnotes/cell_biology/ilustrasi_animalcules.webp)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">ini ilustrasinya</p>
 

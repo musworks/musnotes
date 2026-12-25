@@ -13,7 +13,7 @@ Di sesi 1 kuliah Bahasa Indonesia, ada pertanyaan forum diskusi seperti ini:
 
 <div style="max-width: 530px; margin: 0 auto; text-align: center;">
 
-  ![screenshot pertanyaan](/images/screenshot/bahasa1.png)
+  ![screenshot pertanyaan](https://media.musnotes.my.id/webp/screenshots/bahasa1.webp)
 
   <p style="font-style: italic; font-size: 0.5em; color: #888; margin-top: 10px;">pertanyaan tutor di forum diskusi</p>
 

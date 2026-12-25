@@ -8,7 +8,7 @@ summary: "Catatan tentang batas model linear dalam memahami pertemuan dua arah w
 categories: ["philosophy", "physics"]
 tags: ["time", "entropy", "philosophy", "memory", "identity","perception"]
 cover:
-  image: "/images/profesor-tua.png"
+  image: "https://media.musnotes.my.id/webp/cover/profesor-tua.webp"
   hiddenInSingle: true
   hiddenInList: true
 
@@ -18,7 +18,7 @@ Beberapa waktu lalu, aku melempar sebuah pertanyaan sederhana di Quora tentang k
 
 <div style="max-width: 500px; margin: 0 auto; text-align: center;">
 
-  ![screenshot pertanyaan](/images/screenshot/pertanyaanku1.png)
+  ![screenshot pertanyaan](https://media.musnotes.my.id/webp/screenshots/pertanyaanku1.webp)
 
   <p style="font-style: italic; font-size: 0.5em; color: #888; margin-top: 10px;">pertanyaanku</p>
 
@@ -29,12 +29,12 @@ Salah satu jawaban yang kuterima terasa cukup tajam:
 
 <div style="max-width: 500px; margin: 0 auto; text-align: center;">
 
-  ![screenshot jawaban 1](/images/screenshot/kritiksimon1.png)
+  ![screenshot jawaban 1](https://media.musnotes.my.id/webp/screenshots/kritiksimon1.webp)
 </div>
 
 <div style="max-width: 500px; margin: 0 auto; text-align: center;">
 
-  ![screenshot jawaban2](/images/screenshot/kritiksimon2.png)
+  ![screenshot jawaban2](https://media.musnotes.my.id/webp/screenshots/kritiksimon2.webp)
 </div>
 
 Saat membacanya rasanya seperti dilempar penghapus papan tulis oleh profesor tua. 

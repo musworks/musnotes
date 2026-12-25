@@ -30,7 +30,7 @@ Aku memilih bentuk ini karena ingin project-nya tetap sederhana, cepat dibuka, d
 Quiet Hours juga mendukung pilihan bahasa Inggris dan Indonesia. Bagiku, ini penting karena suasana sebuah aplikasi tidak hanya dibentuk oleh visual, tapi juga oleh bahasa yang muncul ketika seseorang sedang mencoba bertahan dalam satu sesi fokus.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/quiet-hours.png" alt="Quiet Hours Interface Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/quiet-hours.webp" alt="Quiet Hours Interface Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>tampilan utama quiet hours</em></p>
 </div>
 
@@ -43,7 +43,7 @@ Hal yang paling penting dari Quiet Hours adalah atmosfernya.
 Aku ingin tampilannya terasa seperti jurnal atau arsip. Tidak terlalu ramai, tidak terlalu memerintah, dan tidak membuat produktivitas terasa seperti hukuman kecil dengan UI cantik. Setiap spesies yang terbuka menjadi semacam hadiah kecil. tanda bahwa satu sesi telah selesai.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/quiet-hours-reward.png" alt="Quiet Hours Species Unlocked Reward" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/quiet-hours-reward.webp" alt="Quiet Hours Species Unlocked Reward" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>spesies-unlocked</em></p>
 </div>
 

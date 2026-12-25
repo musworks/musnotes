@@ -8,7 +8,7 @@ summary: "ada sebuah tempat yang sangat sempit, padahal tidak ada tanda-tanda ba
 categories: ["prose", "silva-nigra"]
 tags: ["dialogue", "consciousness", "imagination", "story"]
 cover:
-  image: "/images/dialog-di-sela-neuron.png"
+  image: "https://media.musnotes.my.id/webp/cover/dialog-di-sela-neuron.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

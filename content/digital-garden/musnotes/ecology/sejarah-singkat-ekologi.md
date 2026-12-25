@@ -16,7 +16,7 @@ Istilah ekologi mulai digunakan pada tahun 1866 oleh seseorang bernama `Ernst Ha
 
 <div style="max-width: 400px; margin: 0 auto; text-align: center;">
 
-  ![ernst_haeckel](/images/ernst-haeckel.jpg)
+  ![ernst_haeckel](https://media.musnotes.my.id/webp/musnotes/ecology/ernst-haeckel.webp)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">ini dia orangnya</p>
 

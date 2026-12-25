@@ -8,7 +8,7 @@ summary: "A note on the meeting of two temporal orientations, local entropy conf
 categories: ["philosophy", "physics"]
 tags: ["time", "entropy", "causality", "cosmology", "closed-timelike-curves", "conformal-cyclic-cosmology"]
 cover:
-  image: "/images/profesor-tua.png"
+  image: "https://media.musnotes.my.id/webp/cover/profesor-tua.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

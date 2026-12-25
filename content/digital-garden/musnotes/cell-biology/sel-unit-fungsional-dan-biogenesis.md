@@ -20,7 +20,7 @@ Melengkapi teori sel dengan prinsip biogenesis yang terkenal: `omnis cellula ex 
 
 <div style="max-width: 400px; margin: 0 auto; text-align: center;">
 
-  ![ilustrasi pembelahan sel](/images/virchow/ilustrasi_pembelahan_sel.jpg)
+  ![ilustrasi pembelahan sel](https://media.musnotes.my.id/webp/musnotes/cell_biology/ilustrasi_pembelahan_sel.webp)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">Die Cellularpathologie</p>
 

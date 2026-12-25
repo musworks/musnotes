@@ -6,7 +6,7 @@ draft: true
 type: garden-fragment
 layout: single
 cover:
-  image: "/images/sebelum-kesepian-didefinisikan.png"
+  image: "https://media.musnotes.my.id/webp/cover/sebelum-kesepian-didefinisikan.webp"
   hiddenInList: true
   hiddenInSingle: true
 categories: []

@@ -4,7 +4,7 @@ author: "Akiyoshi Rikako"
 status: "owned"
 category: ["Fiction", "Mystery"]
 topics: ["Motherhood", "Crime", "Protection"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786025385810_Holy-Mother.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/holy_mother.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/KyBMBNtRxd"

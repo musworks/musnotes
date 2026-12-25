@@ -4,7 +4,7 @@ date: 2026-07-18T00:00:00+07:00
 type: garden-fragment
 tags: ["music", "debussy", "consciousness",]
 cover:
-  image: "/images/sebuah-rumah-yang-dari-luar-keliatannya-kosong.png"
+  image: "https://media.musnotes.my.id/webp/cover/sebuah-rumah-yang-dari-luar-keliatannya-kosong.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

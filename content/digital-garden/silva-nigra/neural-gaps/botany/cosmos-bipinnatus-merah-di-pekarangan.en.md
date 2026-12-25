@@ -13,7 +13,7 @@ In the yard at home, I planted several individuals of *Cosmos bipinnatus*. Most 
 
 <div style="max-width: 512px; margin: 0 auto; text-align: center;">
 
-![Dark red Cosmos bipinnatus in the yard](/images/cosmos1.jpeg)
+![Dark red Cosmos bipinnatus in the yard](https://media.musnotes.my.id/jpeg/photos/cosmos1.jpeg)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">Dark red Cosmos bipinnatus in the yard</p>
 
@@ -25,7 +25,7 @@ Then one red flower appeared, like a small footnote from genetics.
 
 <div style="max-width: 600px; margin: 0 auto; text-align: center;">
 
-![A red Cosmos bipinnatus separated among pink and white flowers](/images/cosmos3.jpeg)
+![A red Cosmos bipinnatus separated among pink and white flowers](https://media.musnotes.my.id/jpeg/photos/cosmos3.jpeg)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">the red one, separated among pink and white flowers</p>
 
@@ -43,7 +43,7 @@ As a species commonly grown as an ornamental plant, *Cosmos bipinnatus* is often
 
 <div style="max-width: 512px; margin: 0 auto; text-align: center;">
 
-![A population of pink and white Cosmos bipinnatus](/images/cosmos2.jpeg)
+![A population of pink and white Cosmos bipinnatus](https://media.musnotes.my.id/jpeg/photos/cosmos2.jpeg)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">A population of pink and white Cosmos bipinnatus</p>
 

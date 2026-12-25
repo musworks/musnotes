@@ -4,7 +4,7 @@ author: "Joko Pinurbo"
 status: "finished"
 category: ["Poetry", "Literature"]
 topics: ["Indonesian Literature", "Everyday Life", "Social Commentary", "Humor"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/perjamuan_khong_guan.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/perjamuan_khon_guan.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/fjOeBvYlmY"

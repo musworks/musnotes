@@ -6,7 +6,7 @@ type: garden-fragment
 tags: ["music", "bill-evans"]
 summary: A reflection on listening to Bill Evans' "Children's Play Song"
 cover:
-  image: "/images/sebuah-rumah-yang-dari-luar-keliatannya-kosong.png"
+  image: "https://media.musnotes.my.id/webp/cover/sebuah-rumah-yang-dari-luar-keliatannya-kosong.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

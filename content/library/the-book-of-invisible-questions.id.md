@@ -4,7 +4,7 @@ author: "Lala Bohang"
 status: "finished"
 category: ["Literature", "Illustrated Literature", "Philosophical Literature"]
 topics: ["Existentialism", "Self-Reflection", "Human Existence", "Identity", "Uncertainty", "Meaning of Life"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/product-metas/390-u1-i3i.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/the_book_of_invisible_questions.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/SMHdgnyKsM"

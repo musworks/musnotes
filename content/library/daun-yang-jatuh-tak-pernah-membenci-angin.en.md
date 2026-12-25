@@ -4,7 +4,7 @@ author: "Tere Liye"
 status: "finished"
 category: ["Fiction", "Romance", "Drama"]
 topics: ["Love", "Family", "Sacrifice", "Gratitude", "Unrequited Love", "Acceptance"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/picture_meta/2023/4/10/keptpseujhk7alng3chxo3.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/daun_yang_jatuh_tak_pernah_membenci_angin.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/uXNbuPEGke"

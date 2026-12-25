@@ -8,7 +8,7 @@ type: "garden-note"
 categories: ["identity","certainty"]
 tags: ["identity","logic","perception"]
 cover:
-  image: "/images/maaf-aku-gagal-konsisten.png"
+  image: "https://media.musnotes.my.id/webp/cover/maaf-aku-gagal-konsisten.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

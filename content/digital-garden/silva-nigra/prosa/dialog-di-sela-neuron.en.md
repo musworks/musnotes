@@ -8,7 +8,7 @@ summary: "A cafe dialogue about loneliness, the dualism of the mind, and a netwo
 categories: ["Prose", "silva-nigra"]
 tags: ["dialogue", "consciousness", "philosophy", "loneliness"]
 cover:
-  image: "/images/dialog-di-sela-neuron.png"
+  image: "https://media.musnotes.my.id/webp/cover/dialog-di-sela-neuron.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

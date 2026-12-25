@@ -5,7 +5,7 @@ draft: false
 type: garden-fragment
 tags: ["consciousness", "philosophy", "loneliness"]
 cover:
-  image: "/images/sebelum-kesepian-didefinisikan.png"
+  image: "https://media.musnotes.my.id/webp/cover/sebelum-kesepian-didefinisikan.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

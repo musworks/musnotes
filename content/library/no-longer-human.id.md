@@ -4,7 +4,7 @@ author: "Osamu Dazai"
 status: "owned"
 category: ["Fiction"]
 topics: ["Alienation", "Identity", "Existentialism"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/product-metas/4r4e56n21u.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/no_longer_human.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/uLItmaQvgc"

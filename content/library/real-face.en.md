@@ -4,7 +4,7 @@ author: "Chinen Mikito"
 status: "finished"
 category: ["Fiction", "Mystery", "Medical Thriller"]
 topics: ["Medicine", "Plastic Surgery", "Identity", "Medical Ethics"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/product-metas/029l4ez5v1.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/real_face.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/vzaQZIkhAz"

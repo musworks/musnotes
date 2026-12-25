@@ -28,7 +28,7 @@ Aku membayangkannya bukan sebagai *theme* yang terlalu besar dan penuh fitur, me
 Spore tidak mencoba menjadi hutan yang sudah selesai. Ia hanya mencoba menjadi awal yang nyaman.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/spore-homepage.png" alt="Project Spore Homepage Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/spore-homepage.webp" alt="Project Spore Homepage Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>homepage</em></p>
 </div>
 
@@ -71,7 +71,7 @@ Beberapa hal yang menjadi perhatian:
 Project ini tumbuh dari selera Musnotes sendiri, tapi tidak harus berakhir sebagai tiruan Musnotes. Justru, aku ingin Spore bisa menjadi dasar yang dapat diubah oleh orang lain sesuai kebutuhan mereka.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/spore-proses.png" alt="Project Spore Development Process" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/spore-proses.webp" alt="Project Spore Development Process" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>spore-process</em></p>
 </div>
 

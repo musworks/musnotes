@@ -5,7 +5,7 @@ draft: false
 math: false
 type: "garden-note"
 cover:
-  image: "/images/muscrypt.png"
+  image: "https://media.musnotes.my.id/webp/cover/muscrypt.webp"
   hiddenInList: true
   hiddenInSingle: true
 summary: "Muscrypt as an experiment in text transformation, symbolic cipher, and reflection on how writing survives within visual culture."

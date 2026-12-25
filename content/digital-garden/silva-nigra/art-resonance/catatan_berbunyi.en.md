@@ -6,7 +6,7 @@ draft: true
 summary: "Notes on learning about shared state in Sonic Pi: from independent live_loops to loops that read and write state through set and get."
 categories: ["sonic-pi", "logic"]
 cover:
-  image: "/images/profesor-tua.png"
+  image: "https://media.musnotes.my.id/webp/cover/profesor-tua.webp"
   hiddenInSingle: true
   hiddenInList: true
 ---

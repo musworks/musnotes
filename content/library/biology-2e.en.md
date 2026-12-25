@@ -4,7 +4,7 @@ author: "OpenStax"
 status: "used"
 category: ["Biology"]
 topics: ["Cell Biology", "Genetics", "Evolution", "Ecology"]
-cover: "https://assets.openstax.org/oscms-prodcms/media/documents/biology_book_card_2e.svg"
+cover: "https://media.musnotes.my.id/svg/lib_book_cover/biology_book_card_2e.svg"
 type: "book"
 links:
   gramedia: ""

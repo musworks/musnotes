@@ -4,7 +4,7 @@ author: "Akiyoshi Rikako"
 status: "finished"
 category: ["Fiction", "Mystery"]
 topics: ["Murder Mystery"]
-cover: "https://image.gramedia.net/plain/https://cdn.gramedia.com/uploads/items/9786025297281_Girls-In-The-Dark_A6TrNcP.jpg"
+cover: "https://media.musnotes.my.id/avif/lib_book_cover/girls_in_the_dark.avif"
 type: "book"
 links:
   gramedia: "https://aff.gramedia.com/s/IkhmTARMJT"

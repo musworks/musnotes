@@ -8,7 +8,7 @@ summary: "sebuah kisah tentang Butterfly Devil"
 categories: ["prose", "silva-nigra"]
 tags: ["consciousness", "imagination", "story"]
 cover:
-    image: "/images/caity-dan-greta.png"
+    image: "https://media.musnotes.my.id/webp/cover/caity-dan-greta.webp"
     hiddenInSingle: true
     hiddenInList: true
 ---

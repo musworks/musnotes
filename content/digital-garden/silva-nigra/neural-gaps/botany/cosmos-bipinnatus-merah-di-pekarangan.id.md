@@ -13,7 +13,7 @@ Di pekarangan rumah, aku menanam beberapa individu Cosmos bipinnatus. Sebagian b
 
 <div style="max-width: 512px; margin: 0 auto; text-align: center;">
 
-  ![Cosmos bipinnatus merah tua di pekarangan](/images/cosmos1.jpeg)
+  ![Cosmos bipinnatus merah tua di pekarangan](https://media.musnotes.my.id/jpeg/photos/cosmos1.jpeg)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">Cosmos bipinnatus merah tua di pekarangan</p>
 
@@ -25,7 +25,7 @@ Lalu satu bunga merah muncul, seperti catatan kaki dari genetika.
 
 <div style="max-width: 600px; margin: 0 auto; text-align: center;">
 
-  ![Cosmos bipinnatus merah terpisah diantara pink dan putih](/images/cosmos3.jpeg)
+  ![Cosmos bipinnatus merah terpisah diantara pink dan putih](https://media.musnotes.my.id/jpeg/photos/cosmos3.jpeg)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">si merah terpisah diantara pink dan putih</p>
 
@@ -43,7 +43,7 @@ Sebagai spesies yang sering di jadikan tanaman hias, *Cosmos bipinnatus* umum di
 
 <div style="max-width: 512px; margin: 0 auto; text-align: center;">
 
-  ![Populasi Cosmos bipinnatus pink dan putih](/images/cosmos2.jpeg)
+  ![Populasi Cosmos bipinnatus pink dan putih](https://media.musnotes.my.id/jpeg/photos/cosmos2.jpeg)
 
   <p style="font-style: italic; font-size: 0.9em; color: #888; margin-top: 10px;">Populasi Cosmos bipinnatus pink dan putih</p>
 

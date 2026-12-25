@@ -30,7 +30,7 @@ I chose this form because I wanted the project to remain simple, fast to load, a
 Quiet Hours also supports both English and Indonesian options. To me, this is important because the atmosphere of an application is shaped not only by its visuals, but also by the language that appears when someone is trying to persist through a focus session.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/quiet-hours.png" alt="Quiet Hours Interface Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/quiet-hours.webp" alt="Quiet Hours Interface Preview" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>quiet hours main interface</em></p>
 </div>
 
@@ -43,7 +43,7 @@ The most crucial aspect of Quiet Hours is not merely its timer feature, but its 
 I want the layout to feel like a journal or an archive. Not too crowded, not too commanding, and not making productivity feel like a minor punishment wrapped in a pretty UI. Each unlocked species becomes a sort of small reward—not a loud one, but a gentle sign that a session has been completed.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/images/digital-works/quiet-hours-reward.png" alt="Quiet Hours Species Unlocked Reward" style="max-width: 100%; height: auto; border-radius: 8px;">
+  <img src="https://media.musnotes.my.id/webp/musnotes/digital_works/quiet-hours-reward.webp" alt="Quiet Hours Species Unlocked Reward" style="max-width: 100%; height: auto; border-radius: 8px;">
   <p><em>species-unlocked</em></p>
 </div>
 
