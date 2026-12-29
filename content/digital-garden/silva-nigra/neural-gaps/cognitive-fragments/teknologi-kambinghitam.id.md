@@ -1,6 +1,6 @@
 ---
 title: "Teknologi sebagai Kambing Hitam: Dari iPod hingga Generative AI, Apakah kita terus menyalahkan alat atas masalah yang ikut kita ciptakan?"
-date: 2026-12-30T15:00:00+07:00
+date: 2026-12-30T00:00:00+07:00
 draft: false
 math: false
 type: "garden-fragment"
