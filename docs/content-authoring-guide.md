@@ -842,6 +842,37 @@ Avoid:
 - long labels that force nodes to become unreadable on mobile
 - ASCII-art trees, box-drawing characters, or pasted text diagrams for branching layouts
 
+### 6.1 Sequential stage timeline
+
+Use the `orben-cycle` component when content describes a sequence of stages that should read from top to bottom. It places numbered markers beside a simple vertical line and keeps each stage's heading and explanation in normal reading order.
+
+Use it for a short process or recurring cycle with a few stages. For a glossary of terms, use `mus-glossary`; for diagrams with branches or multiple directions, use the flow systems above.
+
+Wrap the HTML in the `rawhtml` shortcode so Hugo keeps the component markup intact:
+
+```md
+{{< rawhtml >}}
+<div class="orben-cycle">
+  <section class="orben-cycle__step">
+    <span class="orben-cycle__number">01</span>
+    <div>
+      <h3>Nama Tahap</h3>
+      <p>Jelaskan tahap ini dengan ringkas.</p>
+    </div>
+  </section>
+  <section class="orben-cycle__step">
+    <span class="orben-cycle__number">02</span>
+    <div>
+      <h3>Tahap Berikutnya</h3>
+      <p>Jelaskan bagaimana proses berlanjut.</p>
+    </div>
+  </section>
+</div>
+{{< /rawhtml >}}
+```
+
+Repeat the `orben-cycle__step` section for each stage and keep marker labels in sequence (`01`, `02`, `03`). The component is responsive and uses the site's theme colors.
+
 Legacy note:
 
 Some older files still contain:
@@ -1160,6 +1191,9 @@ Article-safe reusable classes currently documented here:
 - `mus-glossary__read`
 - `mus-glossary__meaning`
 - `mus-glossary__example`
+- `orben-cycle`
+- `orben-cycle__step`
+- `orben-cycle__number`
 
 Reserved layout-level classes that should not be used inside article bodies:
 

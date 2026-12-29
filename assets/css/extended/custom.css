@@ -5149,6 +5149,58 @@ body:has(.musnotes-index) .main {
     font-size: 1em;
 }
 
+.post-content .orben-cycle {
+    position: relative;
+    display: grid;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.post-content .orben-cycle::before {
+    position: absolute;
+    top: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    width: 2px;
+    background: var(--border);
+    content: "";
+}
+
+.post-content .orben-cycle__step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+}
+
+.post-content .orben-cycle__number {
+    z-index: 1;
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--theme);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.post-content .orben-cycle__step h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1.05rem;
+}
+
+.post-content .orben-cycle__step p {
+    margin: 0 0 0.75rem;
+}
+
+.post-content .orben-cycle__step p:last-child {
+    margin-bottom: 0;
+}
+
 .post-content h3:has(+ .table-wrapper) {
     letter-spacing: 0.04em;
 }
