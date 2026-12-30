@@ -23,11 +23,12 @@ Here, I find a similar concern: the use of _generative AI_ in education is somet
 
 I started imagining a scenario:
 
-> Some lecturers, teachers, tutors, instructors, and the like assume that _"students using AI = lazy or not responsible for their work."_ Based on that assumption, they use _AI detectors_ to look for possible AI use. Meanwhile, some students respond by using _AI humanizers_ so their writing will evade detection.
+> Some lecturers, teachers, tutors, instructors, and the like operate under the assumption that "if a student uses AI, they are either lazy or failing to take responsibility for their work." Based on this premise, they employ AI detectors to sniff out any potential AI usage. In response, some students turn to "AI humanizers" to ensure their writing bypasses these detection tools.
 >
-> Hmm... does this mean **what is being tested is compliance with the detection mechanism, rather than students' epistemic responsibility?** _I don't know._ In my imagination, the cycle might begin with an assumption that appears out of nowhere: suspicion leads to detection, detection leads to evasion, and evasion reinforces suspicion.[^2]
+> Hmm... does this mean that **what is actually being tested is compliance with detection mechanisms, rather than one’s epistemic responsibility?** I don't know.
+> As I see it, this scenario creates a kind of cycle—one that stems from an assumption that seems to have emerged out of nowhere.[^2]
 >
-> *And a student like me can feel offended because it seems like no one is really paying attention to my thoughts and interesting discoveries.（￣︶￣）*
+> *And for a student like me, it’s a bit offensive—as if no one is truly paying attention to my own interesting thoughts and discoveries.（￣︶￣）*
 
 I don't mean to say that all teachers or students act this way.[^2] But when educational institutions prioritize detecting AI use over examining the quality of reasoning and a student's accountability for their claims, there is a risk that academic integrity gets reduced to compliance with procedure rather than responsibility for knowledge.
   

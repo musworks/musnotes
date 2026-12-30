@@ -25,7 +25,8 @@ Aku kepikiran sebuah skenario dalam imajinasiku:
 
 > Beberapa dosen, guru, tutor, instruktur, dan sejenisnya berasumsi bahwa _“mahasiswa/siswa menggunakan AI = malas atau tidak bertanggung jawab atas tugasnya.”_ Berangkat dari asumsi itu, mereka menggunakan _AI detector_ untuk mencari kemungkinan penggunaan AI. Sementara itu, sebagian mahasiswa membalasnya dengan _AI humanizer_ supaya tulisannya lolos dari deteksi.
 >
-> Hmm... apakah ini berarti **yang diuji justru kepatuhan terhadap mekanisme deteksi, bukan tanggung jawab epistemiknya?** _I don't know._ Dalam imajinasiku, siklusnya berawal dari asumsi yang muncul secara misterius[^2]
+> Hmm... apakah ini berarti **yang diuji justru kepatuhan terhadap mekanisme deteksi, bukan tanggung jawab epistemiknya?** _I don't know._ 
+> Dalam imajinasiku, skenario ini membentuk semacam siklus yang berawal dari asumsi yang muncul secara misterius[^2]
 >
 > *Dan mahasiswa sepertiku bisa merasa tersinggung karena merasa tidak ada yang benar-benar memperhatikan pemikiran dan penemuan menarikku.（￣︶￣）*
 
