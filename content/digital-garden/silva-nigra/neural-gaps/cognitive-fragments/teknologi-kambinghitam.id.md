@@ -13,7 +13,7 @@ Saat membaca prolog buku _Social Intelligence_ karya Daniel Goleman, penulisnya 
   
 Salah satu cerita yang ia tulis untuk menunjukkan masalah sosial tersebut adalah kisah Rosie Garcia, seorang pengelola toko roti di _New York City_. Diceritakan pengalaman Rosie saat melayani pelanggannya: ia berkata, "Bisa saya bantu?" berulang kali kepada seorang pelanggan yang menggunakan _iPod_, sampai akhirnya Rosie meninggikan suaranya, barulah pelanggan itu memperhatikannya.[^1]
   
-Bagiku, cara Goleman menceritakan pengalaman ini membuat _iPod_ di telinga pelanggan tampak seperti benda yang mengintervensi dan memutus perhatian sosial. Ini interpreasiku atas efek narasinya, bukan berarti Goleman secara eksplisit menempatkan teknologi sebagai penyebab utama. Dari anekdot itu saja, aku juga tidak tahu apakah _iPod_ satu-satunya alasan pelanggan itu tidak merespons Rosie.
+Bagiku, cara Goleman menceritakan pengalaman ini membuat _iPod_ di telinga pelanggan tampak seperti benda yang mengintervensi dan memutus perhatian sosial. Ini interpretasiku atas efek narasinya, bukan berarti Goleman secara eksplisit menempatkan teknologi sebagai penyebab utama. Dari anekdot itu saja, aku juga tidak tahu apakah _iPod_ satu-satunya alasan pelanggan itu tidak merespons Rosie.
 
 Aku jadi bertanya-tanya: bagaimana kalau keengganan berinteraksi di ruang publik kota besar memang sudah menjadi bagian dari dinamika sosial kita sendiri? Dalam kisah ini, perhatian kita bisa cepat tertuju ke alat yang dipakai seseorang, sementara kondisi sosial di sekitarnya lebih sulit terlihat.
   
@@ -25,7 +25,7 @@ Aku kepikiran sebuah skenario dalam imajinasiku:
 
 > Beberapa dosen, guru, tutor, instruktur, dan sejenisnya berasumsi bahwa _“mahasiswa/siswa menggunakan AI = malas atau tidak bertanggung jawab atas tugasnya.”_ Berangkat dari asumsi itu, mereka menggunakan _AI detector_ untuk mencari kemungkinan penggunaan AI. Sementara itu, sebagian mahasiswa membalasnya dengan _AI humanizer_ supaya tulisannya lolos dari deteksi.
 >
-> Hmm... apakah ini berarti **yang diuji justru kepatuhan terhadap mekanisme deteksi, bukan tanggung jawab epistemiknya?** _I don't know._ Dalam imajinasiku, siklusnya bisa berawal dari asumsi yang muncul entah dari mana: kecurigaan mendorong deteksi, deteksi mendorong pengelakan, lalu pengelakan memperkuat kecurigaan.[^2]
+> Hmm... apakah ini berarti **yang diuji justru kepatuhan terhadap mekanisme deteksi, bukan tanggung jawab epistemiknya?** _I don't know._ Dalam imajinasiku, siklusnya berawal dari asumsi yang muncul secara misterius[^2]
 >
 > *Dan mahasiswa sepertiku bisa merasa tersinggung karena merasa tidak ada yang benar-benar memperhatikan pemikiran dan penemuan menarikku.（￣︶￣）*
 
